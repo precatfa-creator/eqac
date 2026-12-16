@@ -1,0 +1,48 @@
+test_adjustments (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_adjustments) ... ok
+test_arabic_catalog (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_arabic_catalog) ... ok
+test_attributed_lines (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_attributed_lines) ... ok
+test_authorization_and_funding (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_authorization_and_funding) ... ok
+test_budget_events (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_budget_events) ... ok
+test_budget_position (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_budget_position) ... ok
+test_chapter_totals (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_chapter_totals) ... ok
+test_company_user_permission (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_company_user_permission) ... ok
+test_cycle (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_cycle) ... ok
+test_dates (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_dates) ... ok
+test_department_override (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_department_override) ... ok
+test_duplicate_version_and_replacement (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_duplicate_version_and_replacement) ... ok
+test_effective_lookup (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_effective_lookup) ... ok
+test_explorer (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_explorer) ... ok
+test_hierarchy (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_hierarchy) ... ok
+test_invalid_department_mappings (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_invalid_department_mappings) ... ok
+test_lifecycle (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_lifecycle) ... ok
+test_multiyear_project (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_multiyear_project) ... ok
+test_native_hooks_disabled (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_native_hooks_disabled) ... ok
+test_preparer_can_only_draft (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_preparer_can_only_draft) ... ok
+test_project_order_matching (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_project_order_matching) ... ok
+test_project_scope (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_project_scope) ... ok
+test_proposal_validation (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_proposal_validation) ... ok
+test_purchase_order_matching (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_purchase_order_matching) ... ok
+test_revenue_receipts (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_revenue_receipts) ... ok
+test_separate_proposal_and_appropriation (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_separate_proposal_and_appropriation) ... ok
+test_treasury_exposure (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_treasury_exposure) ... ok
+test_version_periods (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_version_periods) ... ok
+test_wrong_company (eqac.eqac.doctype.eqac_finance_profile.test_eqac_finance_profile.TestFinanceProfile.test_wrong_company) ... ok
+test_build_example (eqac.public_finance.test_budget.TestBudgetBalance.test_build_example) ... ok
+test_funding_is_separate (eqac.public_finance.test_budget.TestBudgetBalance.test_funding_is_separate) ... ok
+test_invalid_amounts (eqac.public_finance.test_budget.TestBudgetBalance.test_invalid_amounts) ... ok
+test_invalid_stage (eqac.public_finance.test_budget.TestBudgetBalance.test_invalid_stage) ... ok
+test_overrun_visible (eqac.public_finance.test_budget.TestBudgetBalance.test_overrun_visible) ... ok
+test_partial_reservation (eqac.public_finance.test_budget.TestBudgetBalance.test_partial_reservation) ... ok
+test_invalid_posts_do_not_consume (eqac.public_finance.test_execution.TestAllocation.test_invalid_posts_do_not_consume) ... ok
+test_partial_funding_and_reversal (eqac.public_finance.test_execution.TestAllocation.test_partial_funding_and_reversal) ... ok
+test_payment_order_requires_unused_release (eqac.public_finance.test_execution.TestAllocation.test_payment_order_requires_unused_release) ... ok
+test_release_and_reuse (eqac.public_finance.test_execution.TestAllocation.test_release_and_reuse) ... ok
+test_reversal_order (eqac.public_finance.test_execution.TestAllocation.test_reversal_order) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 18.579s
+
+OK
+PASS server A4 and text verification for EQAC Annual Appropriation
+PASS server A4 and text verification for EQAC Collection Receipt
+PASS server A4 and text verification for EQAC Proposed Budget

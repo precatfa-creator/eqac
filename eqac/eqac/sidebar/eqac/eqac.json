@@ -1,0 +1,261 @@
+{
+ "doctype": "Sidebar",
+ "module": "EQAC",
+ "title": "EQAC",
+ "app": "eqac",
+ "name": "EQAC",
+ "standard": 1,
+ "header_icon": "calculator-duotone",
+ "items": [
+  {
+   "type": "Link",
+   "label": "Dashboard",
+   "link_type": "Dashboard",
+   "link_to": "Public Financial Management",
+   "icon": "chart-column",
+   "collapsible": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Proposal",
+   "link_type": "DocType",
+   "link_to": "EQAC Budget Proposal",
+   "collapsible": 1,
+   "icon": "file-pen-line"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Appropriation",
+   "link_type": "DocType",
+   "link_to": "EQAC Appropriation",
+   "collapsible": 1,
+   "icon": "stamp"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Event",
+   "link_type": "DocType",
+   "link_to": "EQAC Budget Event",
+   "collapsible": 1,
+   "icon": "notebook-pen"
+  },
+  {
+   "type": "Section Break",
+   "label": "Reports",
+   "icon": "sheet",
+   "indent": 1,
+   "keep_closed": 1,
+   "collapsible": 1,
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Chapter Position",
+   "link_type": "Report",
+   "link_to": "EQAC Chapter Position",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Position",
+   "link_type": "Report",
+   "link_to": "EQAC Budget Position",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Explorer",
+   "link_type": "Report",
+   "link_to": "EQAC Budget Explorer",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Section Break",
+   "label": "Development Projects",
+   "icon": "folder-kanban",
+   "indent": 1,
+   "keep_closed": 1,
+   "collapsible": 1,
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Project Budgets",
+   "link_type": "DocType",
+   "link_to": "EQAC Project Budget",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Multiyear Projects",
+   "link_type": "Report",
+   "link_to": "EQAC Multiyear Projects",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Section Break",
+   "label": "EQAC Revenue Management",
+   "icon": "hand-coins",
+   "indent": 1,
+   "keep_closed": 1,
+   "collapsible": 1,
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Assessment",
+   "link_type": "DocType",
+   "link_to": "EQAC Revenue Assessment",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Receipt",
+   "link_type": "DocType",
+   "link_to": "EQAC Revenue Receipt",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Reconciliation",
+   "link_type": "Report",
+   "link_to": "EQAC Revenue Reconciliation",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Section Break",
+   "label": "EQAC Treasury Management",
+   "icon": "landmark",
+   "indent": 1,
+   "keep_closed": 1,
+   "collapsible": 1,
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Treasury Record",
+   "link_type": "DocType",
+   "link_to": "EQAC Treasury Record",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Treasury Exposure",
+   "link_type": "Report",
+   "link_to": "EQAC Treasury Exposure",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Section Break",
+   "label": "EQAC Finance Setup",
+   "icon": "database",
+   "indent": 1,
+   "keep_closed": 1,
+   "collapsible": 1,
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Finance Profile",
+   "link_type": "DocType",
+   "link_to": "EQAC Finance Profile",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "Government Entity",
+   "link_type": "DocType",
+   "link_to": "Company",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "Fiscal Year",
+   "link_type": "DocType",
+   "link_to": "Fiscal Year",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "Department",
+   "link_type": "DocType",
+   "link_to": "Department",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Link",
+   "label": "Account",
+   "link_type": "DocType",
+   "link_to": "Account",
+   "collapsible": 1,
+   "child": 1
+  },
+  {
+   "type": "Section Break",
+   "label": "Assistant and Portals",
+   "icon": "message-circle",
+   "indent": 1,
+   "keep_closed": 1,
+   "collapsible": 1,
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "AI Assistant",
+   "link_type": "URL",
+   "collapsible": 1,
+   "child": 1,
+   "url": "/ai_chat",
+   "open_in_new_tab": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC AI Settings",
+   "link_type": "DocType",
+   "collapsible": 1,
+   "child": 1,
+   "link_to": "EQAC AI Settings"
+  },
+  {
+   "type": "Link",
+   "label": "Results Portal",
+   "link_type": "URL",
+   "collapsible": 1,
+   "child": 1,
+   "url": "/results",
+   "open_in_new_tab": 1
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Result Portal Settings",
+   "link_type": "DocType",
+   "collapsible": 1,
+   "child": 1,
+   "link_to": "EQAC Result Portal Settings"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC User Manual",
+   "link_type": "URL",
+   "url": "/assets/eqac/manual/index.html",
+   "icon": "book-open",
+   "collapsible": 1,
+   "open_in_new_tab": 1
+  }
+ ],
+ "modified": "2026-12-17 09:46:00.000000"
+}

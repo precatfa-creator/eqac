@@ -1,0 +1,19 @@
+<section dir="rtl" lang="ar" style="text-align:right;color:#334155;font-size:14px;overflow-wrap:anywhere">
+  {% if letter_head and not no_letterhead %}{{ letter_head }}{% endif %}
+  <p style="color:#9a4318;border-bottom:3px solid #b45309;padding-bottom:12px">نموذج داخلي مقترح — لا يُعدّ سندًا حكوميًا رسميًا</p>
+  <h2>{{ doc.company | e }}</h2>
+  <h3>سند قبض رقم <bdi>{{ doc.receipt_number | e }}</bdi> · {{ ['مسودة', 'معتمد', 'ملغى'][doc.docstatus] }}</h3>
+  <table class="table table-bordered" style="table-layout:fixed;width:100%">
+    {% for label, value in [
+      ('تاريخ التحصيل', doc.collected_on), ('السنة المالية', doc.fiscal_year),
+      ('الدافع', doc.customer), ('مكان التحصيل', doc.location),
+      ('مرجع ربط الإيراد', doc.assessment), ('مرجع قيد الدفع', doc.payment_entry),
+      ('المحصّل', doc.officer), ('مرجع التحقق الداخلي', doc.name),
+      ('تعديل للسند', doc.amended_from)
+    ] %}
+      {% if value %}<tr><th style="text-align:right;width:35%">{{ label }}</th><td><bdi>{{ value | e }}</bdi></td></tr>{% endif %}
+    {% endfor %}
+  </table>
+  <h3>المبلغ المحصّل <span dir="ltr">{{ "{:,.3f}".format(doc.collected) | replace(",", "٬") | replace(".", "٫") }}</span> دينار ليبي</h3>
+  <p style="margin-top:48px">توقيع المحصّل __________________　 توقيع المراجع __________________</p>
+</section>

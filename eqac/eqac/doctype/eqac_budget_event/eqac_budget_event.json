@@ -1,0 +1,288 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Budget Event",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Finance Preparer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1
+  },
+  {
+   "role": "EQAC Budget Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "create": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-BE-{#####}",
+ "fields": [
+  {
+   "fieldname": "event_section",
+   "fieldtype": "Section Break",
+   "label": "Transaction Details"
+  },
+  {
+   "fieldname": "company",
+   "label": "Government Entity",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Company",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "appropriation",
+   "label": "EQAC Appropriation",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EQAC Appropriation",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "code",
+   "label": "Classification Code",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "event_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "event_type",
+   "label": "Event Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Reserve\nCommit\nRelease Reservation\nRelease Commitment\nReverse\nFinancial Authorization\nFunding Release\nTransfer Out\nSupplementary Appropriation\nRecognize Invoice\nDisburse\nPayment Order",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "event_date",
+   "label": "Event Date",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amount",
+   "label": "Transaction Amount",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "precision": "3",
+   "in_list_view": 1,
+   "options": "currency"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "Currency"
+  },
+  {
+   "fieldname": "related_section",
+   "fieldtype": "Section Break",
+   "label": "Related Entries"
+  },
+  {
+   "fieldname": "source_event",
+   "label": "Source Event",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "options": "EQAC Budget Event"
+  },
+  {
+   "fieldname": "related_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "target_code",
+   "label": "Destination Classification",
+   "fieldtype": "Data",
+   "depends_on": "eval:doc.event_type==\"Transfer Out\""
+  },
+  {
+   "fieldname": "target_sequence",
+   "label": "Destination Sequence",
+   "fieldtype": "Int",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Authorization and Funding"
+  },
+  {
+   "fieldname": "authority",
+   "label": "Issuing Authority",
+   "fieldtype": "Data",
+   "depends_on": "eval:doc.event_type==\"Financial Authorization\" || doc.event_type==\"Funding Release\" || doc.event_type==\"Transfer Out\" || doc.event_type==\"Supplementary Appropriation\" || doc.event_type==\"Payment Order\"",
+   "mandatory_depends_on": "eval:doc.event_type==\"Financial Authorization\" || doc.event_type==\"Funding Release\" || doc.event_type==\"Transfer Out\" || doc.event_type==\"Supplementary Appropriation\" || doc.event_type==\"Payment Order\""
+  },
+  {
+   "fieldname": "funding_source",
+   "label": "Funding Source",
+   "fieldtype": "Data",
+   "depends_on": "eval:doc.event_type==\"Financial Authorization\" || doc.event_type==\"Funding Release\"",
+   "mandatory_depends_on": "eval:doc.event_type==\"Financial Authorization\" || doc.event_type==\"Funding Release\""
+  },
+  {
+   "fieldname": "authorization_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "valid_until",
+   "label": "Authorization Valid Until",
+   "fieldtype": "Date",
+   "depends_on": "eval:doc.event_type==\"Financial Authorization\"",
+   "mandatory_depends_on": "eval:doc.event_type==\"Financial Authorization\""
+  },
+  {
+   "fieldname": "evidence",
+   "label": "Supporting Document",
+   "fieldtype": "Attach",
+   "depends_on": "eval:doc.event_type==\"Financial Authorization\" || doc.event_type==\"Funding Release\" || doc.event_type==\"Transfer Out\" || doc.event_type==\"Supplementary Appropriation\" || doc.event_type==\"Payment Order\"",
+   "mandatory_depends_on": "eval:doc.event_type==\"Financial Authorization\" || doc.event_type==\"Funding Release\" || doc.event_type==\"Transfer Out\" || doc.event_type==\"Supplementary Appropriation\" || doc.event_type==\"Payment Order\""
+  },
+  {
+   "fieldname": "support_section",
+   "fieldtype": "Section Break",
+   "label": "Supporting Information"
+  },
+  {
+   "fieldname": "reference",
+   "label": "Transaction Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "voucher_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting Reference"
+  },
+  {
+   "fieldname": "voucher_type",
+   "label": "Source Document Type",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "voucher_name",
+   "label": "Source Document",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "voucher_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "voucher_row",
+   "label": "Source Row",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "audit_section",
+   "fieldtype": "Section Break",
+   "label": "Posting Details"
+  },
+  {
+   "fieldname": "sequence",
+   "label": "Posting Sequence",
+   "fieldtype": "Int",
+   "reqd": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "event_key",
+   "label": "Event Key",
+   "fieldtype": "Data",
+   "reqd": 0,
+   "hidden": 1,
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "posted_by",
+   "label": "Posted By",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "User"
+  },
+  {
+   "fieldname": "audit_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "no_copy": 1,
+   "read_only": 1,
+   "options": "EQAC Budget Event"
+  }
+ ],
+ "field_order": [
+  "event_section",
+  "company",
+  "appropriation",
+  "code",
+  "event_column",
+  "event_type",
+  "event_date",
+  "amount",
+  "currency",
+  "related_section",
+  "source_event",
+  "related_column",
+  "target_code",
+  "target_sequence",
+  "authorization_section",
+  "authority",
+  "funding_source",
+  "authorization_column",
+  "valid_until",
+  "evidence",
+  "support_section",
+  "reference",
+  "reason",
+  "voucher_section",
+  "voucher_type",
+  "voucher_name",
+  "voucher_column",
+  "voucher_row",
+  "audit_section",
+  "sequence",
+  "event_key",
+  "posted_by",
+  "audit_column",
+  "amended_from"
+ ]
+}

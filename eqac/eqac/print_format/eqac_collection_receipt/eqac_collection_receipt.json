@@ -1,0 +1,10 @@
+{
+ "doctype": "Print Format",
+ "name": "EQAC Collection Receipt",
+ "module": "EQAC",
+ "doc_type": "EQAC Revenue Receipt",
+ "standard": "Yes",
+ "custom_format": 1,
+ "print_format_type": "Jinja",
+ "html": "{% include 'eqac/eqac/print_format/eqac_collection_receipt/eqac_collection_receipt.html' %}"
+}

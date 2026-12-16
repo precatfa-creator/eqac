@@ -1,0 +1,16 @@
+{
+ "doctype": "Dock",
+ "app": "eqac",
+ "name": "eqac",
+ "standard": 1,
+ "items": [
+  {
+   "title": "EQAC",
+   "link_to": "EQAC",
+   "link_type": "Sidebar",
+   "icon": "calculator-soft",
+   "hidden": 0,
+   "added": 0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "doctype": "Report",
+ "name": "EQAC Revenue Reconciliation",
+ "report_name": "EQAC Revenue Reconciliation",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "EQAC",
+ "ref_doctype": "EQAC Revenue Assessment",
+ "add_total_row": 1,
+ "roles": [
+  {
+   "role": "EQAC Revenue Reviewer"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ]
+}

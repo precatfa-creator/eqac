@@ -1,0 +1,166 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Revenue Assessment",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Revenue Officer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "EQAC Revenue Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "create": 1,
+   "report": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-RA-{#####}",
+ "fields": [
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Assessment Details"
+  },
+  {
+   "fieldname": "company",
+   "label": "Government Entity",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Company",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Customer",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "assessment_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Fiscal Year",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "revenue_code",
+   "label": "Revenue Classification",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "valuation_section",
+   "fieldtype": "Section Break",
+   "label": "Amount and Deadlines"
+  },
+  {
+   "fieldname": "assessed",
+   "label": "Assessed Amount",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "precision": "3",
+   "in_list_view": 1,
+   "options": "currency"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "Currency"
+  },
+  {
+   "fieldname": "valuation_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_date",
+   "label": "Assessment Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "due_date",
+   "label": "Payment Due Date",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "basis_section",
+   "fieldtype": "Section Break",
+   "label": "Account and Legal Basis"
+  },
+  {
+   "fieldname": "income_account",
+   "label": "Account",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Account"
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "no_copy": 1,
+   "read_only": 1,
+   "options": "EQAC Revenue Assessment"
+  },
+  {
+   "fieldname": "basis_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "legal_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  }
+ ],
+ "field_order": [
+  "assessment_section",
+  "company",
+  "customer",
+  "assessment_column",
+  "fiscal_year",
+  "revenue_code",
+  "valuation_section",
+  "assessed",
+  "currency",
+  "valuation_column",
+  "assessment_date",
+  "due_date",
+  "basis_section",
+  "income_account",
+  "amended_from",
+  "basis_column",
+  "legal_reference"
+ ]
+}

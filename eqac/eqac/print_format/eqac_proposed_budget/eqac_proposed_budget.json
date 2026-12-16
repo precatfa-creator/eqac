@@ -1,0 +1,10 @@
+{
+ "doctype": "Print Format",
+ "name": "EQAC Proposed Budget",
+ "module": "EQAC",
+ "doc_type": "EQAC Budget Proposal",
+ "standard": "Yes",
+ "custom_format": 1,
+ "print_format_type": "Jinja",
+ "html": "{% include 'eqac/templates/eqac_budget_print.html' %}"
+}

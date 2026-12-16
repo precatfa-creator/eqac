@@ -1,0 +1,4 @@
+Synthetic disposable MariaDB test runs, 2026-12-16. These outputs predate the later accounting extensions.
+Retrying stale submission in a new transaction
+PASS ['EQAC-FP-00005', 'EQAC-FP-00006'] ['overlap', 'submitted'] [0, 1]
+PASS ['refused', 'submitted'] BudgetBalance(original=100000, supplementary=0, transfers_in=0, transfers_out=0, reserved=100000, committed=0, unpaid=0, disbursed=0, authorized=0, released=0)

@@ -1,0 +1,26 @@
+@import url("./tajawal.css");
+
+html:lang(ar) {
+	--sidebar-width: min(256px, 85vw);
+	--font-stack: Tajawal, "InterVariable", "Inter", system-ui, sans-serif;
+	--text-tiny: 12px;
+	--text-2xs: 12px;
+	--text-xs: 13px;
+	--text-sm: 14px;
+	--text-base: 15px;
+	--text-lg: 17px;
+	--text-p-2xs: 12px;
+	--text-p-xs: 13px;
+	--text-p-sm: 14px;
+	--text-p-base: 15px;
+}
+
+html:lang(ar) .body-sidebar .sidebar-item-label {
+	letter-spacing: normal;
+	line-height: 1.45;
+	font-weight: 500;
+}
+
+html:lang(ar) .body-sidebar :is(.standard-sidebar-item.indent, .active-sidebar) .sidebar-item-label {
+	font-weight: 700;
+}

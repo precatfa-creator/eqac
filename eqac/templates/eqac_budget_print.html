@@ -1,0 +1,36 @@
+{% set approved = doc.doctype == 'EQAC Appropriation' %}
+{% macro amount(value) -%}
+<span dir="ltr">{{ "{:,.3f}".format(value) | replace(",", "٬") | replace(".", "٫") }}</span>
+{%- endmacro %}
+<section lang="ar" dir="rtl" style="text-align:right;color:#334155;overflow-wrap:anywhere;word-wrap:break-word">
+  {% if letter_head and not no_letterhead %}{{ letter_head }}{% endif %}
+  <p style="border-bottom:2px solid #b45309;color:#9a4318">نموذج داخلي مقترح — ليس وثيقة حكومية رسمية</p>
+  <h2>{{ doc.company | e }}</h2>
+  <h3>{{ 'الاعتماد المالي' if approved else 'مشروع الميزانية' }} · {{ ['مسودة', 'مقدّم', 'ملغى'][doc.docstatus] }}</h3>
+  <p>المرجع الداخلي <bdi>{{ doc.name | e }}</bdi> · السنة المالية <bdi>{{ doc.fiscal_year | e }}</bdi> · تاريخ السريان <bdi>{{ doc.effective_date | e }}</bdi></p>
+  <p>الإدارة {{ doc.department | e }} · ملف الإعداد المالي <bdi>{{ doc.profile | e }}</bdi></p>
+  {% if approved %}
+    <p>الجهة المصدرة {{ doc.authority | e }} · مرجع القرار <bdi>{{ doc.legal_reference | e }}</bdi></p>
+    <p>مرجع مشروع الميزانية <bdi>{{ doc.proposal | e }}</bdi></p>
+  {% else %}
+    <p>لا يمنح هذا المقترح إذنًا بالصرف.</p>
+  {% endif %}
+  <table class="table table-bordered" style="table-layout:fixed;width:100%;text-align:right">
+    <thead style="display:table-header-group">
+      <tr><th>رمز البند</th><th>المطلوب (د.ل)</th><th>{{ 'المعتمد (د.ل)' if approved else 'المبررات' }}</th></tr>
+    </thead>
+    <tbody>
+      {% for row in doc.lines %}
+        <tr style="page-break-inside:avoid"><td><bdi>{{ row.code | e }}</bdi>
+          {% if row.project %}<br>المشروع <bdi>{{ row.project | e }}</bdi>{% endif %}
+          {% if row.funding_source %}<br>مصدر التمويل <bdi>{{ row.funding_source | e }}</bdi>{% endif %}
+        </td><td>{{ amount(row.requested) }}</td>
+        <td>{% if approved %}{{ amount(row.approved) }}{% else %}{{ row.justification | e }}{% endif %}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <div style="page-break-inside:avoid">
+    <h4>{{ 'إجمالي الاعتماد' if approved else 'إجمالي المطلوب' }} {{ amount(doc.total_approved if approved else doc.total_requested) }} دينار ليبي</h4>
+    <p style="margin-top:42px">توقيع المُعدّ __________________　 توقيع المراجع __________________</p>
+  </div>
+</section>

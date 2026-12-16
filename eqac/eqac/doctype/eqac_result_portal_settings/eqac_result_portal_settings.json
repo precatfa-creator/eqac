@@ -1,0 +1,48 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Result Portal Settings",
+ "engine": "InnoDB",
+ "issingle": 1,
+ "track_changes": 1,
+ "field_order": [
+  "demo_section",
+  "enable_demo",
+  "demo_column",
+  "demo_email"
+ ],
+ "fields": [
+  {
+   "fieldname": "demo_section",
+   "fieldtype": "Section Break",
+   "label": "Demo Access"
+  },
+  {
+   "fieldname": "enable_demo",
+   "label": "Enable Demo Data",
+   "fieldtype": "Check",
+   "default": "0",
+   "description": "When enabled, the /results portal accepts sample lookup values and any six-digit code and returns synthetic results. National numbers must be 12 digits starting with 1 or 2. A real code is still emailed to the demo recipient when an outgoing email account exists. When disabled, the portal refuses all lookups."
+  },
+  {
+   "fieldname": "demo_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "demo_email",
+   "label": "Demo OTP Recipient",
+   "fieldtype": "Data",
+   "options": "Email",
+   "depends_on": "enable_demo",
+   "mandatory_depends_on": "enable_demo"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  }
+ ]
+}

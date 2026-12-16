@@ -1,0 +1,183 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Payment Certificate",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Finance Preparer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "EQAC Budget Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "create": 1,
+   "report": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-PC-{#####}",
+ "fields": [
+  {
+   "fieldname": "contract",
+   "label": "EQAC Government Contract",
+   "fieldtype": "Link",
+   "options": "EQAC Government Contract",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supplier",
+   "label": "Contractor",
+   "fieldtype": "Link",
+   "options": "Supplier",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "project",
+   "label": "Development Project",
+   "fieldtype": "Link",
+   "options": "Project",
+   "read_only": 1
+  },
+  {
+   "fieldname": "certificate_date",
+   "label": "Certificate Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cumulative_value",
+   "label": "Cumulative Work Value",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "physical_progress",
+   "label": "Physical Completion %",
+   "fieldtype": "Percent"
+  },
+  {
+   "fieldname": "is_final",
+   "label": "Final Certificate",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "evidence",
+   "label": "Measurement Document",
+   "fieldtype": "Attach",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sequence",
+   "label": "Certificate Number",
+   "fieldtype": "Int",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "previous_cumulative",
+   "label": "Previously Certified",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gross_amount",
+   "label": "Gross Amount This Period",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retention_rate",
+   "label": "Retention Rate",
+   "fieldtype": "Percent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retention_amount",
+   "label": "Retention Withheld",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retention_released",
+   "label": "Retention Released",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_amount",
+   "label": "Net Payable",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "submitted_key",
+   "label": "Submitted Certificate",
+   "fieldtype": "Data",
+   "unique": 1,
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "field_order": [
+  "contract",
+  "company",
+  "supplier",
+  "project",
+  "certificate_date",
+  "currency",
+  "cumulative_value",
+  "physical_progress",
+  "is_final",
+  "evidence",
+  "sequence",
+  "previous_cumulative",
+  "gross_amount",
+  "retention_rate",
+  "retention_amount",
+  "retention_released",
+  "net_amount",
+  "submitted_key"
+ ]
+}

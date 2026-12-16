@@ -1,0 +1,62 @@
+EQAC Government Contract,العقد الحكومي
+EQAC Contract Allocation,مخصص العقد السنوي
+EQAC Payment Certificate,شهادة الدفع للمقاول
+EQAC Contract Position,الموقف المالي للعقود
+Contract Number,رقم العقد
+Contract Subject,موضوع العقد
+Contractor,المقاول
+Signing Date,تاريخ التوقيع
+Planned Completion Date,تاريخ الإنجاز المخطط
+Contract Value,قيمة العقد
+Retention Rate,نسبة التأمين المحتجز
+Rate agreed in the contract. No legal default is applied.,النسبة المتفق عليها في العقد. لا تُطبّق نسبة قانونية افتراضية.
+Annual Allocations,المخصصات السنوية
+Budget Commitment,الارتباط المالي
+Allocated Amount,المبلغ المخصص
+Total Allocated,إجمالي المخصص
+Certificate Date,تاريخ الشهادة
+Cumulative Work Value,القيمة التراكمية للأعمال المنجزة
+Final Certificate,الشهادة الختامية
+Measurement Document,مستند القياس
+Certificate Number,رقم الشهادة
+Previously Certified,المعتمد سابقًا
+Gross Amount This Period,إجمالي قيمة هذه الفترة
+Retention Withheld,التأمين المحتجز
+Retention Released,التأمين المفرج عنه
+Net Payable,صافي المستحق
+Committed Allocations,المخصصات المرتبط بها
+Future Year Obligations,التزامات السنوات القادمة
+Certified Work to Date,الأعمال المعتمدة حتى تاريخه
+Retention Held,رصيد التأمين المحتجز
+Net Certified,صافي المعتمد
+Uncertified Contract Value,قيمة العقد غير المعتمدة بعد
+"Record the contract number, subject, authority and approval reference.",سجّل رقم العقد وموضوعه وجهة الاعتماد ومرجعه.
+Select an active contractor.,اختر مقاولًا نشطًا.
+The planned completion date must follow the signing date.,يجب أن يلي تاريخ الإنجاز المخطط تاريخ التوقيع.
+The retention rate must be between 0 and 100.,يجب أن تكون نسبة التأمين المحتجز بين 0 و100.
+Select a valid fiscal year.,اختر سنة مالية صحيحة.
+Use each commitment once.,استخدم كل ارتباط مالي مرة واحدة.
+Uncommitted allocations must fall in a future fiscal year.,يجب أن تقع المخصصات غير المرتبط بها في سنة مالية قادمة.
+Future-year obligations require a development project budget.,تتطلب التزامات السنوات القادمة ميزانية مشروع تنموي معتمدة.
+Add at least one annual allocation.,أضف مخصصًا سنويًا واحدًا على الأقل.
+Annual allocations must equal the contract value.,يجب أن يساوي مجموع المخصصات السنوية قيمة العقد.
+Select a submitted commitment of this entity.,اختر ارتباطًا ماليًا معتمدًا تابعًا لهذه الجهة.
+The commitment belongs to a different fiscal year.,ينتمي الارتباط المالي إلى سنة مالية مختلفة.
+The commitment's project differs from the contract.,مشروع الارتباط المالي لا يطابق مشروع العقد.
+Each allocation must match the full commitment amount.,يجب أن يطابق كل مخصص كامل مبلغ الارتباط المالي.
+Attach the private approval document to this contract.,أرفق مستند الاعتماد الخاص بهذا العقد.
+Allocations cannot be added or removed after submission.,لا يمكن إضافة المخصصات أو حذفها بعد الاعتماد.
+A linked commitment cannot be changed.,لا يمكن تغيير ارتباط مالي مربوط.
+Cancel the payment certificates of this contract first.,ألغِ شهادات الدفع لهذا العقد أولًا.
+A submitted contract holds this commitment.,يرتبط هذا الالتزام المالي بعقد معتمد.
+Contract obligations for {0} would exceed the approved multi-year schedule.,ستتجاوز التزامات العقود للسنة {0} الجدول متعدد السنوات المعتمد.
+Select a submitted contract.,اختر عقدًا معتمدًا.
+A final certificate has closed this contract.,أُغلق هذا العقد بشهادة ختامية.
+Certificate dates must follow the contract and the previous certificate.,يجب أن يلي تاريخ الشهادة تاريخ العقد والشهادة السابقة.
+The cumulative value cannot exceed the contract value.,لا يمكن أن تتجاوز القيمة التراكمية قيمة العقد.
+The cumulative value must exceed the previous certificate.,يجب أن تتجاوز القيمة التراكمية قيمة الشهادة السابقة.
+Certified work exceeds the funding committed to date.,تتجاوز الأعمال المعتمدة التمويل المرتبط به حتى تاريخه.
+Attach the private measurement document to this certificate.,أرفق مستند القياس الخاص بهذه الشهادة.
+Cancel the latest certificate first.,ألغِ الشهادة الأحدث أولًا.
+Select a company and cutoff date.,اختر الجهة وتاريخ الإقفال.
+Invalid filter.,عامل تصفية غير صالح.

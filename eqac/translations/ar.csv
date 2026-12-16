@@ -1,0 +1,355 @@
+EQAC Finance Profile,ملف الإعداد المالي
+EQAC Budget Classification Line,سطر تصنيف الميزانية
+Classification Version,إصدار التصنيف
+Source Reference,مرجع المصدر
+Budget Classification,تصنيف الميزانية
+Classification Code,رمز التصنيف
+Parent Code,رمز الأصل
+Arabic Name,الاسم بالعربية
+English Name,الاسم بالإنجليزية
+Select an active fiscal year for this company.,اختر سنة مالية نشطة لهذه الشركة.
+Effective dates must be ordered and within the fiscal year.,يجب ترتيب تاريخي السريان ضمن السنة المالية.
+Enter a classification version and source reference.,أدخل إصدار التصنيف ومرجع المصدر.
+Each row needs a unique code and Arabic name.,أدخل رمزاً فريداً واسماً بالعربية لكل سطر.
+Only leaf rows must have an account.,اربط كل بند نهائي بحساب واترك حساب المجموعة فارغاً.
+Every parent must be a group and every group must have children.,يجب أن يكون كل أصل مجموعة وأن تحتوي كل مجموعة على بنود.
+Circular classification hierarchy.,يوجد ارتباط دائري في شجرة التصنيف.
+Choose active ledger accounts belonging to the profile company.,اختر حسابات نشطة غير تجميعية تابعة للشركة المحددة.
+This classification version is already submitted for this company and year.,سبق تقديم إصدار التصنيف لهذه الشركة والسنة المالية.
+A submitted profile already covers part of this period.,يوجد ملف مقدم يغطي جزءاً من هذه الفترة.
+"Specify the company, fiscal year and review date.",حدد الشركة والسنة المالية وتاريخ المراجعة.
+Multiple submitted profiles cover this date. Review the configuration.,يوجد أكثر من ملف مقدم لهذا التاريخ. راجع الإعدادات.
+EQAC Department Mapping,ربط الحساب بالقسم
+Department Account Overrides,الحسابات البديلة حسب القسم
+Department mappings require a leaf classification code.,يتطلب ربط القسم رمز بند نهائي.
+Only one account per classification and department is allowed.,يسمح بحساب واحد فقط لكل بند وقسم.
+Choose active non-group departments belonging to the profile company.,اختر أقساماً نشطة غير تجميعية تابعة للشركة المحددة.
+Select a leaf classification in the effective profile.,اختر بنداً نهائياً في الملف الساري.
+The selected department or account is unavailable for this company.,القسم أو الحساب المحدد غير متاح لهذه الشركة.
+EQAC Finance Preparer,معد الإعدادات المالية
+Public Financial Management,المالية
+Another profile is being submitted. Reload the draft and try again.,يجري تقديم ملف آخر. أعد تحميل المسودة ثم حاول مجدداً.
+EQAC Budget Reviewer,مراجع الميزانية
+EQAC Budget Proposal,مقترح الميزانية
+EQAC Appropriation,الاعتماد المالي
+EQAC Proposal Line,بند المقترح
+EQAC Appropriation Line,بند الاعتماد
+Proposal Lines,بنود المقترح
+Appropriation Lines,بنود الاعتماد
+Requested Amount,المبلغ المطلوب
+Approved Amount,المبلغ المعتمد
+Total Requested,إجمالي المطلوب
+Total Approved,إجمالي المعتمد
+Issuing Authority,الجهة المصدرة
+Approval Document,مستند الاعتماد
+Submitted Proposal,المقترح المقدم
+Justification,المبررات
+Enter a positive amount below one trillion with up to three decimal places.,أدخل مبلغاً موجباً أقل من تريليون وبثلاث منازل عشرية على الأكثر.
+"Select a submitted profile covering the company, year and date.",اختر ملفاً مقدماً يطابق الشركة والسنة والتاريخ.
+Budget planning currently supports LYD only.,يدعم إعداد الميزانية حالياً الدينار الليبي فقط.
+Use a distinct leaf classification on each budget line.,استخدم بنداً نهائياً مختلفاً لكل سطر في الميزانية.
+Add at least one budget line.,أضف بند ميزانية واحداً على الأقل.
+A different reviewer must submit this document.,يجب أن يقدّم المستند مراجع آخر غير منشئه.
+The finance profile is no longer submitted.,لم يعد ملف الإعداد المالي في حالة التقديم.
+Explain the requested amount on each line.,وضح مبررات المبلغ المطلوب في كل سطر.
+Select a submitted proposal for this exact budget scope.,اختر مقترحاً مقدماً يطابق نطاق الميزانية المحدد.
+Record the issuing authority and approval reference.,أدخل الجهة المصدرة ومرجع الاعتماد.
+Each appropriation line must appear in the submitted proposal.,يجب أن يرد كل بند اعتماد في المقترح المقدم.
+The proposal is no longer submitted.,لم يعد المقترح في حالة التقديم.
+Attach the private approval document to this appropriation.,أرفق مستند الاعتماد بهذا السجل كملف خاص.
+EQAC Budget Event,حركة تنفيذ الميزانية
+Event Date,تاريخ الحركة
+Event Type,نوع الحركة
+Reserve,حجز
+Commit,ارتباط
+Release Reservation,فك الحجز
+Release Commitment,فك الارتباط
+Reverse,عكس الحركة
+Source Event,الحركة الأصلية
+Transaction Reference,مرجع المعاملة
+Posting Sequence,تسلسل الترحيل
+Event Key,مفتاح الحركة
+Posted By,رحّلها
+Select an approved appropriation line.,اختر بنداً من الاعتماد المقدم.
+Inconsistent budget history. Review the allocation.,سجل الميزانية غير متسق. راجع التخصيص.
+Provide a transaction reference and reason.,أدخل مرجع المعاملة وسببها.
+Select a submitted appropriation for this company.,اختر اعتماداً مقدماً لهذه الشركة.
+The event date falls outside the appropriation period.,تاريخ الحركة خارج فترة الاعتماد.
+Backdated budget events are not supported.,لا يمكن إدخال حركة تسبق آخر حركة للبند.
+This transaction reference was already posted on this line.,سبق ترحيل مرجع المعاملة لهذا البند.
+Submit a reversal to correct a budget event.,قدّم حركة عكسية لتصحيح حركة الميزانية.
+Invalid or duplicate event.,الحركة غير صالحة أو مكررة.
+Invalid reversal.,الحركة العكسية غير صالحة.
+Insufficient appropriation or unexpected source.,الاعتماد غير كافٍ أو الحركة الأصلية غير متوقعة.
+Invalid source event.,الحركة الأصلية غير صالحة.
+Insufficient remaining source amount.,المبلغ المتبقي من الحركة الأصلية غير كافٍ.
+Unknown event.,نوع الحركة غير معروف.
+Released balance already reused.,سبق استخدام الرصيد المحرر.
+Reverse dependent events first.,اعكس الحركات التابعة أولاً.
+EQAC Budget Position,موقف الاعتمادات والارتباطات
+Open Reservations,الحجوزات المفتوحة
+Outstanding Commitments,الارتباطات القائمة
+Available Appropriation,الاعتماد المتاح
+As of Date,حتى تاريخ
+"Select a company, fiscal year and cutoff date.",اختر الشركة والسنة المالية وتاريخ نهاية التقرير.
+Invalid department.,القسم غير صالح.
+Incomplete access to budget events.,صلاحيات الاطلاع على حركات الميزانية غير مكتملة.
+Financial Authorization,التفويض المالي
+Funding Release,إشعار التسييل
+Funding Source,مصدر التمويل
+Authorization Valid Until,نهاية صلاحية التفويض
+Supporting Document,المستند المؤيد
+Authorized Amount,المبلغ المفوض
+Notified Funding,التسييل حسب الإشعارات
+Authorization exceeds the appropriation or has an unexpected source.,يتجاوز التفويض الاعتماد أو يشير إلى حركة أصلية غير متوقعة.
+"Provide the authority, funding source and supporting document.",أدخل الجهة ومصدر التمويل والمستند المؤيد.
+Check the authorization validity period.,تحقق من فترة صلاحية التفويض.
+Attach private evidence to this funding record.,أرفق مستنداً خاصاً بسجل التمويل.
+Select a valid authorization for this funding source.,اختر تفويضاً سارياً لمصدر التمويل المحدد.
+Transfer Out,مناقلة صادرة
+Transfer In,مناقلة واردة
+Supplementary Appropriation,اعتماد إضافي
+Revised Appropriation,الاعتماد المعدل
+Destination Classification,رمز البند المستفيد
+Destination Sequence,تسلسل البند المستفيد
+Unexpected adjustment source.,مصدر التعديل غير متوقع.
+The adjustment would leave insufficient balance for existing obligations or authorizations.,الرصيد بعد التعديل لا يكفي لتغطية الالتزامات أو التفويضات القائمة.
+Provide the adjustment authority and evidence.,حدد الجهة المخولة بالتعديل وأرفق المستند المؤيد.
+Select a different destination line.,اختر بنداً مستفيداً مختلفاً عن البند المصدر.
+Cross-chapter transfers are disabled.,المناقلات بين الأبواب غير مفعلة.
+Reverse the original transaction from its source line.,اعكس المعاملة الأصلية من البند المصدر.
+Attach private evidence to this transaction.,أرفق مستنداً خاصاً بهذه المعاملة.
+EQAC Commitment,الارتباط المالي
+A submitted purchase order already uses this commitment.,يرتبط هذا الارتباط المالي بأمر شراء مقدم.
+Assign a distinct commitment to every order line.,حدد ارتباطاً مالياً مستقلاً لكل سطر في أمر الشراء.
+"Only simple LYD orders without taxes, discounts or subcontracting are supported.",يقتصر الدعم على أوامر الشراء بالدينار الليبي دون ضرائب أو خصومات أو تعاقد من الباطن.
+Order lines do not reconcile with the total.,مجموع البنود لا يطابق إجمالي أمر الشراء.
+Select accessible submitted commitments for this company.,اختر ارتباطات مقدمة لهذه الشركة يمكنك الاطلاع عليها.
+Order date falls outside the commitment period.,تاريخ أمر الشراء خارج فترة الارتباط.
+The remaining commitment must match the order line amount.,يجب أن يطابق الرصيد المتبقي من الارتباط مبلغ السطر.
+Recognize Invoice,إثبات الفاتورة
+Disburse,صرف فعلي
+Payment Order,أمر الصرف
+EQAC Payment Order,أمر الصرف الحكومي
+Open Payment Orders,أوامر الصرف المفتوحة
+Recognized Unpaid,المستحق غير المسدد
+Disbursed Amount,المبلغ المدفوع
+Source Document Type,نوع المستند الأصلي
+Source Document,المستند الأصلي
+Source Row,السطر الأصلي
+Accounting movements must originate in ERPNext.,يجب إنشاء الحركات المحاسبية من مستندات النظام المحاسبي.
+Cancel the original accounting document in ERPNext.,ألغ المستند المحاسبي الأصلي في النظام المحاسبي.
+Payment exceeds released funding.,الدفعة تتجاوز التمويل المسيّل.
+Order exceeds unallocated funding.,أمر الصرف يتجاوز التمويل غير المخصص.
+Funding has already been used.,سبق استخدام التمويل.
+Only simple unpaid LYD invoices with linked order lines are supported.,يقتصر الدعم على الفواتير البسيطة غير المدفوعة بالدينار الليبي والمرتبطة ببنود أوامر شراء.
+Invoice line does not match the purchase order.,سطر الفاتورة لا يطابق أمر الشراء.
+Missing submitted commitment.,الارتباط المقدم غير موجود.
+Provide approved payment orders for fully allocated LYD supplier payments.,حدد أوامر صرف معتمدة لدفعات الموردين الموزعة بالكامل بالدينار الليبي.
+The payment order must match the supplier invoice.,يجب أن يطابق أمر الصرف فاتورة المورد.
+The payment executor must be independent of the order creator and reviewer.,يجب أن يكون منفذ الدفعة شخصاً آخر غير منشئ أمر الصرف ومراجعه.
+Invoice expense account differs from the approved budget mapping.,حساب المصروف في الفاتورة لا يطابق الحساب المعتمد للبند.
+Cancel and amend the voucher to change budget allocations.,ألغ المستند وعدله لتغيير التخصيصات المالية.
+EQAC Revenue Assessment,ربط الإيراد
+EQAC Revenue Receipt,إيصال التحصيل
+EQAC Revenue Officer,موظف التحصيل
+EQAC Revenue Reviewer,مراجع الإيرادات
+Revenue Classification,تصنيف الإيراد
+Assessment Date,تاريخ ربط الإيراد
+Assessed Amount,المبلغ المستحق
+Receipt Number,رقم الإيصال
+Collection Location,مكان التحصيل
+Collection Officer,المحصل
+Collected On,تاريخ التحصيل
+Collected Amount,المبلغ المحصل
+Receipt Payment Key,معرف دفعة التحصيل
+Receipt Number Key,معرف رقم الإيصال
+Check the assessment year and due date.,تحقق من سنة ربط الإيراد وتاريخ الاستحقاق.
+Choose an active LYD income account for this company.,اختر حساب إيراد نشطاً بالدينار الليبي لهذه الشركة.
+Enter the revenue code and assessment basis.,أدخل رمز الإيراد وسند الربط.
+Enter the receipt number and collection location.,أدخل رقم الإيصال ومكان التحصيل.
+The receipt must match the assessment and a submitted LYD customer payment.,يجب أن يطابق الإيصال ربط الإيراد ودفعة عميل مقدمة بالدينار الليبي.
+Check the submitted assessment and payment.,تحقق من تقديم ربط الإيراد والدفعة.
+Payment already recorded on a receipt.,سبق تسجيل الدفعة في إيصال تحصيل.
+Collection exceeds the remaining assessment.,يتجاوز المبلغ المحصل الرصيد المستحق.
+EQAC Revenue Reconciliation,مطابقة المستحقات والتحصيل
+Cancelled Receipt Amount,قيمة الإيصالات الملغاة
+Overdue Amount,المبلغ المتأخر
+Invalid revenue code.,رمز الإيراد غير صالح.
+Incomplete access to revenue receipts.,صلاحيات الاطلاع على إيصالات التحصيل غير مكتملة.
+Receipt and assessment scopes differ.,لا تتطابق بيانات الشركة والسنة المالية للإيصال وربط الإيراد.
+Incomplete access to bank evidence.,صلاحيات الاطلاع على مستندات المطابقة المصرفية غير مكتملة.
+A receipt has no corresponding submitted payment.,يوجد إيصال دون دفعة مقدمة مطابقة.
+Bank allocations do not reconcile with the receipt.,تخصيصات الحركة المصرفية لا تطابق الإيصال.
+Matched Direct Deposits,الإيداعات المباشرة المطابقة
+No Direct Bank Match,تحصيل بلا مطابقة مصرفية مباشرة
+Show Direct Bank Matches,عرض المطابقة المصرفية المباشرة
+EQAC Treasury Record,سجل الخزانة
+EQAC Treasury Exposure,متابعة السلف والضمانات
+EQAC Treasury Officer,مسؤول الخزانة
+EQAC Treasury Reviewer,مراجع الخزانة
+Treasury Instrument,نوع السلفة أو الضمان
+Tender Guarantee,ضمان العطاء
+Performance Guarantee,ضمان حسن التنفيذ
+Other Bank Guarantee,ضمان مصرفي آخر
+Employee Advance,سلفة موظف
+Supplier Advance,دفعة مقدمة للمورد
+Treasury Source Key,معرف مستند الخزانة
+Review Deadline,موعد المراجعة
+Original Amount,المبلغ الأصلي
+Review Status,حالة المراجعة
+Guarantee Expiry,انتهاء الضمان
+Unsettled Advance,الرصيد غير المسوى
+Review due,حان موعد المراجعة
+Pending review,بانتظار المراجعة
+No outstanding balance,لا يوجد رصيد قائم
+Choose the matching treasury source type.,اختر نوع المستند المطابق للسلفة أو الضمان.
+A review deadline and source reference are required.,حدد موعد المراجعة ومرجع المستند.
+Treasury records currently support LYD only.,تدعم سجلات الخزانة حالياً الدينار الليبي فقط.
+The treasury source must be submitted.,يجب تقديم المستند الأصلي للخزانة.
+The guarantee must identify an LYD account belonging to this company.,يجب ربط الضمان بحساب بالدينار الليبي تابع للشركة المحددة.
+Schedule review within the guarantee validity period.,حدد موعد المراجعة ضمن فترة سريان الضمان.
+Check the advance company and review deadline.,تحقق من شركة السلفة وموعد المراجعة.
+Select a fully unallocated LYD supplier advance.,اختر دفعة مقدمة للمورد بالدينار الليبي لم يخصص منها أي مبلغ.
+Select a treasury instrument.,اختر نوع السلفة أو الضمان.
+A treasury source is missing or inaccessible.,أحد مستندات الخزانة غير موجود أو لا يمكن الاطلاع عليه.
+Inconsistent advance settlement.,مبالغ تسوية السلفة غير متطابقة.
+Government Entity,الجهة الحكومية
+EQAC Collection Receipt,سند قبض داخلي
+EQAC Proposed Budget,نموذج مشروع الميزانية
+EQAC Annual Appropriation,نموذج الاعتماد السنوي
+EQAC,المالية
+EQAC Budget Planning,الميزانية وتنفيذها
+EQAC Revenue Management,الإيرادات والتحصيل
+EQAC Treasury Management,الخزانة والضمانات
+EQAC Finance Setup,إعدادات المالية
+EQAC Chapter Position,الموقف المالي حسب الأبواب
+EQAC Budget Chapter,الباب
+Add Budget Chapters,إضافة أبواب الميزانية
+Enter the approved codes for the applicable chapters only.,أدخل الرموز المعتمدة للأبواب المنطبقة فقط.
+Select at least one chapter and use unique codes.,اختر بابًا واحدًا على الأقل واستخدم رموزًا غير مكررة.
+Budget chapter already exists in this profile.,الباب موجود بالفعل في هذا الملف.
+No chapter assigned,غير مسند إلى باب
+EQAC Budget Explorer,مستكشف الميزانية
+Search classifications,البحث في رموز التصنيف وأسمائه
+Earlier cutoff,تاريخ المقارنة السابق
+Choose a comparison date before the cutoff.,اختر تاريخًا للمقارنة يسبق تاريخ التقرير.
+Enter text to search classifications.,أدخل نصًا للبحث في التصنيفات.
+Budget hierarchy,التسلسل الهرمي للميزانية
+Execution rate,نسبة التنفيذ
+Allocation status,حالة الاعتماد
+Earlier available balance,الرصيد المتاح سابقًا
+Available balance change,التغير في الرصيد المتاح
+Earlier disbursement,المنصرف سابقًا
+Disbursement change,التغير في المنصرف
+Zero revised allocation,لا يوجد اعتماد معدل
+Balance exhausted,نفد الرصيد المتاح
+Balance available,يوجد رصيد متاح
+Development Project,المشروع التنموي
+Select an active project belonging to this entity.,اختر مشروعًا نشطًا تابعًا لهذه الجهة.
+Funding source differs from the approved line.,مصدر التمويل لا يطابق البند المعتمد.
+Transfers must preserve the approved project and funding source.,يجب أن تحافظ المناقلة على المشروع ومصدر التمويل المعتمدين.
+Order project differs from the approved line.,مشروع أمر الشراء لا يطابق البند المعتمد.
+Invoice project differs from the purchase order.,مشروع الفاتورة لا يطابق أمر الشراء.
+Invalid project or funding filter.,عامل تصفية المشروع أو التمويل غير صالح.
+EQAC Project Budget,ميزانية المشروع متعدد السنوات
+EQAC Project Budget Year,السقف السنوي للمشروع
+EQAC Multiyear Projects,المشروعات متعددة السنوات
+Approved Total Cost,التكلفة الإجمالية المعتمدة
+Annual Ceiling,السقف السنوي
+Annual Ceilings,السقوف السنوية
+Total Scheduled,إجمالي السقوف السنوية
+Appropriated to Date,المعتمد حتى تاريخه
+Current Year Allocation,مخصص السنة الحالية
+Invoiced Amount,المبالغ المفوترة
+Future Year Requirements,احتياجات السنوات القادمة
+Unappropriated Project Cost,تكلفة المشروع غير المعتمدة بعد
+Physical Completion %,نسبة الإنجاز الفعلي
+Financial Completion %,نسبة الإنجاز المالي
+Enter each fiscal year once.,أدخل كل سنة مالية مرة واحدة.
+Add at least one annual ceiling.,أضف سقفًا سنويًا واحدًا على الأقل.
+Annual ceilings exceed the approved total project cost.,تتجاوز السقوف السنوية التكلفة الإجمالية المعتمدة للمشروع.
+Attach the private approval document to this project budget.,أرفق مستند الاعتماد الخاص بميزانية هذا المشروع.
+Submitted appropriations use this project budget. Cost revisions are not supported yet.,توجد اعتمادات معتمدة على ميزانية هذا المشروع. تعديل التكلفة غير مدعوم بعد.
+Annual project appropriations for {0} would exceed the approved multi-year schedule.,ستتجاوز اعتمادات المشروع للسنة {0} الجدول متعدد السنوات المعتمد.
+Transaction Amount,المبلغ
+Payment Due Date,تاريخ الاستحقاق
+Effective Date,تاريخ السريان
+Effective From,يسري من
+Effective To,يسري حتى
+EQAC Result Portal Settings,إعدادات بوابة النتائج
+Enable Demo Data,تفعيل البيانات التجريبية
+Demo OTP Recipient,مستلم رمز التحقق التجريبي
+"When enabled, the /results portal accepts sample lookup values and any six-digit code and returns synthetic results. National numbers must be 12 digits starting with 1 or 2. A real code is still emailed to the demo recipient when an outgoing email account exists. When disabled, the portal refuses all lookups.",عند التفعيل، تقبل بوابة /results بيانات بحث تجريبية وأي رمز من 6 أرقام وتعرض نتائج تجريبية. يجب أن يتكوّن الرقم الوطني من 12 رقمًا وأن يبدأ بـ 1 أو 2. يُرسل رمز حقيقي إلى المستلم التجريبي عند وجود حساب بريد صادر. عند الإيقاف، ترفض البوابة جميع الاستعلامات.
+EQAC User Manual,دليل المستخدم
+EQAC AI Settings,إعدادات المساعد الذكي
+Model,النموذج
+System Prompt,تعليمات النظام
+"Stored encrypted. For Gemini, create a key at https://aistudio.google.com/app/apikey. The key never reaches the browser; the /ai_chat portal is off until a key and model are set.",يُحفظ مشفراً. لمفتاح Gemini أنشئ مفتاحاً من https://aistudio.google.com/app/apikey. لا يصل المفتاح إلى المتصفح، وتبقى بوابة /ai_chat معطلة حتى يُضبط المفتاح والنموذج.
+"Model id as the provider names it, for example gemini-2.5-flash. List fallbacks separated by commas; the next one is tried when a model is busy or over quota.",معرّف النموذج كما يسميه مزود الخدمة، مثل gemini-2.5-flash. يمكن إدراج نماذج بديلة مفصولة بفواصل، ويُجرَّب التالي عند انشغال النموذج أو تجاوز حصته.
+"Any OpenAI-compatible endpoint: Gemini (default), OpenAI, OpenRouter, Groq, Ollama, LiteLLM.",أي واجهة متوافقة مع OpenAI: Gemini (افتراضي) أو OpenAI أو OpenRouter أو Groq أو Ollama أو LiteLLM.
+EQAC Revised Appropriation,الاعتماد المعدل
+EQAC Outstanding Commitments,الارتباطات القائمة
+EQAC Disbursed Amount,المصروف فعليًا
+EQAC Available Appropriation,الاعتماد المتاح
+EQAC Chapter Execution,تنفيذ الميزانية حسب الأبواب
+EQAC Appropriation by Chapter,توزيع الاعتماد على الأبواب
+EQAC Monthly Collections,التحصيل الشهري
+Development Projects,المشروعات التنموية
+No appropriations for this fiscal year yet.,لا توجد اعتمادات لهذه السنة المالية بعد.
+No collections recorded yet.,لم يُسجَّل أي تحصيل بعد.
+Project Budgets,ميزانيات المشروعات
+Model Connection,الاتصال بالنموذج
+Assistant Instructions,تعليمات المساعد
+Demo Access,الدخول التجريبي
+Budget Scope,نطاق الميزانية
+Requested Allocations,المخصصات المطلوبة
+Proposal Summary,ملخص المقترح
+Proposal Reference,مرجع المقترح
+Approval and Evidence,الموافقة والمستندات المؤيدة
+Approved Allocations,المخصصات المعتمدة
+Approval Summary,ملخص الاعتماد
+Classification Reference,مرجع التصنيف
+Validity Period,مدة السريان
+Classification Structure,هيكل التصنيف
+Department Accounts,حسابات الإدارات
+Project and Cost,المشروع والتكلفة
+Annual Distribution,التوزيع السنوي
+Transaction Details,بيانات الحركة
+Related Entries,الحركات المرتبطة
+Authorization and Funding,الإذن والتمويل
+Supporting Information,البيانات المؤيدة
+Accounting Reference,المرجع المحاسبي
+Posting Details,بيانات التسجيل
+Assessment Details,بيانات الربط
+Amount and Deadlines,القيمة والمواعيد
+Account and Legal Basis,الحساب والسند القانوني
+Receipt Details,بيانات الإيصال
+Collection Details,بيانات التحصيل
+Instrument Details,بيانات الأداة المالية
+Source and Value,المستند والقيمة
+Allocation Details,بيانات المخصص
+Request Details,بيانات الطلب
+Request Rationale,مبررات الطلب
+Classification and Names,التصنيف والتسميات
+Account Mapping,ربط الحساب
+Department and Account,الإدارة والحساب
+Annual Allocation,المخصص السنوي
+No {0} created,لا توجد سجلات في «{0}» حتى الآن
+Create your first {0} to get started.,أنشئ أول سجل في «{0}» للبدء.
+No {0} found,لا توجد سجلات مطابقة في «{0}»
+Clear the filters to see all records.,أزل عوامل التصفية لعرض جميع السجلات.
+Nothing has been added yet.,لم تُضف أي سجلات بعد.
+Assistant and Portals,المساعد والبوابات
+AI Assistant,المساعد الذكي
+Results Portal,بوابة النتائج
+Budget Planning,تخطيط الميزانية
+Budget Execution,تنفيذ الميزانية
+Related Events,الحركات المرتبطة
+Seed Demo Data,إنشاء بيانات تجريبية
+"Create a separate EQDM company with standard accounts, a department, a submitted training profile, a draft proposal and two private CSV files? An empty site also gets a fiscal year. Existing demo records will be reused.",هل تريد إنشاء جهة تدريبية مستقلة برمز EQDM مع حسابات قياسية وقسم وملف إعداد مالي مقدّم ومسودة مقترح وملفّي CSV خاصين؟ ستُنشأ سنة مالية إذا لم توجد أي سنة. إذا سبق إنشاء البيانات التجريبية فستُفتح دون تكرار.
+Preparing demo records,جارٍ إعداد البيانات التجريبية
+Demo data created,تم إنشاء البيانات التجريبية
+Opening existing demo data,جارٍ فتح البيانات التجريبية الموجودة
+An active unrestricted fiscal year covering today is required.,يلزم وجود سنة مالية نشطة تشمل تاريخ اليوم وغير مقيدة بجهات محددة.
+The demo company or abbreviation is in use. No records were changed.,اسم الجهة التدريبية أو اختصارها مستخدم مسبقًا. لم تتغير السجلات.

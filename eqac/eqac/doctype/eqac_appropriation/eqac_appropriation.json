@@ -1,0 +1,204 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Appropriation",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Finance Preparer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "EQAC Budget Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "create": 1,
+   "report": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-AP-{#####}",
+ "fields": [
+  {
+   "fieldname": "source_section",
+   "fieldtype": "Section Break",
+   "label": "Proposal Reference"
+  },
+  {
+   "fieldname": "proposal",
+   "label": "EQAC Budget Proposal",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EQAC Budget Proposal",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "submitted_proposal",
+   "label": "Submitted Proposal",
+   "fieldtype": "Data",
+   "unique": 1,
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Budget Scope"
+  },
+  {
+   "fieldname": "company",
+   "label": "Government Entity",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Company",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "department",
+   "label": "Department",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Department",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "profile",
+   "label": "EQAC Finance Profile",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EQAC Finance Profile"
+  },
+  {
+   "fieldname": "scope_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Fiscal Year",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "effective_date",
+   "label": "Effective Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "Currency"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Approval and Evidence"
+  },
+  {
+   "fieldname": "authority",
+   "label": "Issuing Authority",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "legal_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "authorization_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "evidence",
+   "label": "Approval Document",
+   "fieldtype": "Attach",
+   "reqd": 1
+  },
+  {
+   "fieldname": "allocations_section",
+   "fieldtype": "Section Break",
+   "label": "Approved Allocations"
+  },
+  {
+   "fieldname": "lines",
+   "label": "Appropriation Lines",
+   "fieldtype": "Table",
+   "reqd": 1,
+   "options": "EQAC Appropriation Line"
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Summary"
+  },
+  {
+   "fieldname": "total_approved",
+   "label": "Total Approved",
+   "fieldtype": "Currency",
+   "reqd": 0,
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1,
+   "options": "currency"
+  },
+  {
+   "fieldname": "summary_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "no_copy": 1,
+   "read_only": 1,
+   "options": "EQAC Appropriation"
+  }
+ ],
+ "field_order": [
+  "source_section",
+  "proposal",
+  "submitted_proposal",
+  "scope_section",
+  "company",
+  "department",
+  "profile",
+  "scope_column",
+  "fiscal_year",
+  "effective_date",
+  "currency",
+  "authorization_section",
+  "authority",
+  "legal_reference",
+  "authorization_column",
+  "evidence",
+  "allocations_section",
+  "lines",
+  "summary_section",
+  "total_approved",
+  "summary_column",
+  "amended_from"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Finance Profile",
+ "engine": "InnoDB",
+ "field_order": [
+  "profile_section",
+  "company",
+  "version_code",
+  "profile_column",
+  "fiscal_year",
+  "legal_reference",
+  "validity_section",
+  "effective_from",
+  "validity_column",
+  "effective_to",
+  "codes_section",
+  "classifications",
+  "mapping_section",
+  "department_mappings",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "profile_section",
+   "fieldtype": "Section Break",
+   "label": "Classification Reference"
+  },
+  {
+   "fieldname": "company",
+   "label": "Government Entity",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Company",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "version_code",
+   "label": "Classification Version",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "profile_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Fiscal Year",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "legal_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "validity_section",
+   "fieldtype": "Section Break",
+   "label": "Validity Period"
+  },
+  {
+   "fieldname": "effective_from",
+   "label": "Effective From",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "validity_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_to",
+   "label": "Effective To",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "codes_section",
+   "fieldtype": "Section Break",
+   "label": "Classification Structure"
+  },
+  {
+   "fieldname": "classifications",
+   "label": "Budget Classification",
+   "fieldtype": "Table",
+   "reqd": 1,
+   "options": "EQAC Budget Classification Line"
+  },
+  {
+   "fieldname": "mapping_section",
+   "fieldtype": "Section Break",
+   "label": "Department Accounts"
+  },
+  {
+   "fieldname": "department_mappings",
+   "fieldtype": "Table",
+   "options": "EQAC Department Mapping",
+   "label": "Department Account Overrides"
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "options": "EQAC Finance Profile",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "autoname": "format:EQAC-FP-{#####}",
+ "is_submittable": 1,
+ "track_changes": 1,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1
+  },
+  {
+   "role": "EQAC Finance Preparer",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EQAC Budget Reviewer",
+   "read": 1
+  }
+ ]
+}

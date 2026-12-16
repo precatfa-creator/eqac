@@ -53,3 +53,10 @@ jspm_packages/
 
 # Aider AI Chat
 .aider*
+
+# Local browser traces, Windows download metadata and site credentials
+.playwright-mcp/
+*:Zone.Identifier
+preview-password
+site_config.json
+common_site_config.json

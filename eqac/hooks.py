@@ -8,24 +8,28 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
+QAA_ICON = "/assets/eqac/images/qaa/qaa-icon.png"
+app_logo_url = QAA_ICON
+website_context = {"favicon": QAA_ICON, "splash_image": QAA_ICON}
+
+required_apps = ["erpnext"]
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "eqac",
-# 		"logo": "/assets/eqac/logo.png",
-# 		"title": "EQAC",
-# 		"route": "/eqac",
-# 		"has_permission": "eqac.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "eqac",
+		"logo": QAA_ICON,
+		"title": "Public Financial Management",
+		"route": "/desk/eqac/public-financial-management",
+		"sequence_id": 3,
+	}
+]
 
 # Includes in <head>
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/eqac/css/eqac.css"
+app_include_css = "/assets/eqac/css/desk.css"
 # app_include_js = "/assets/eqac/js/eqac.js"
 
 # include js, css files in header of web template
@@ -86,7 +90,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "eqac.install.before_install"
-# after_install = "eqac.install.after_install"
+after_install = "eqac.install.set_branding"
+after_migrate = ["eqac.install.set_branding"]
 
 # Uninstallation
 # ------------
@@ -262,3 +267,20 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+doc_events = {
+	"Purchase Order": {
+		"before_submit": "eqac.public_finance.procurement.check_order",
+		"before_update_after_submit": "eqac.public_finance.procurement.check_order",
+	},
+	"Purchase Invoice": {
+		"before_update_after_submit": "eqac.public_finance.accounting.protect_allocations",
+		"on_submit": "eqac.public_finance.accounting.recognize_invoice",
+		"on_cancel": "eqac.public_finance.accounting.reverse_voucher",
+	},
+	"Payment Entry": {
+		"before_update_after_submit": "eqac.public_finance.accounting.protect_allocations",
+		"on_submit": "eqac.public_finance.accounting.post_payment",
+		"on_cancel": "eqac.public_finance.accounting.reverse_voucher",
+	},
+}

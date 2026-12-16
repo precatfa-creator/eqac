@@ -1,0 +1,66 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC AI Settings",
+ "engine": "InnoDB",
+ "issingle": 1,
+ "track_changes": 1,
+ "field_order": [
+  "connection_section",
+  "model",
+  "base_url",
+  "connection_column",
+  "api_key",
+  "instructions_section",
+  "system_prompt"
+ ],
+ "fields": [
+  {
+   "fieldname": "connection_section",
+   "fieldtype": "Section Break",
+   "label": "Model Connection"
+  },
+  {
+   "fieldname": "model",
+   "label": "Model",
+   "fieldtype": "Data",
+   "description": "Model id as the provider names it, for example gemini-2.5-flash. List fallbacks separated by commas; the next one is tried when a model is busy or over quota."
+  },
+  {
+   "fieldname": "base_url",
+   "label": "Base URL",
+   "fieldtype": "Data",
+   "default": "https://generativelanguage.googleapis.com/v1beta/openai/",
+   "description": "Any OpenAI-compatible endpoint: Gemini (default), OpenAI, OpenRouter, Groq, Ollama, LiteLLM."
+  },
+  {
+   "fieldname": "connection_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "api_key",
+   "label": "API Key",
+   "fieldtype": "Password",
+   "length": 255,
+   "description": "Stored encrypted. For Gemini, create a key at https://aistudio.google.com/app/apikey. The key never reaches the browser; the /ai_chat portal is off until a key and model are set."
+  },
+  {
+   "fieldname": "instructions_section",
+   "fieldtype": "Section Break",
+   "label": "Assistant Instructions"
+  },
+  {
+   "fieldname": "system_prompt",
+   "label": "System Prompt",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Treasury Record",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Treasury Officer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "EQAC Treasury Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "create": 1,
+   "report": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-TR-{#####}",
+ "fields": [
+  {
+   "fieldname": "instrument_section",
+   "fieldtype": "Section Break",
+   "label": "Instrument Details"
+  },
+  {
+   "fieldname": "company",
+   "label": "Government Entity",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Company",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "instrument",
+   "label": "Treasury Instrument",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Tender Guarantee\nPerformance Guarantee\nOther Bank Guarantee\nEmployee Advance\nSupplier Advance",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "instrument_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "legal_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "review_date",
+   "label": "Review Deadline",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "origin_section",
+   "fieldtype": "Section Break",
+   "label": "Source and Value"
+  },
+  {
+   "fieldname": "reference_type",
+   "label": "Source Document Type",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "DocType",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "reference_name",
+   "label": "Source Document",
+   "fieldtype": "Dynamic Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "reference_type"
+  },
+  {
+   "fieldname": "source_key",
+   "label": "Treasury Source Key",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "no_copy": 1,
+   "read_only": 1,
+   "options": "EQAC Treasury Record"
+  },
+  {
+   "fieldname": "origin_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount",
+   "label": "Original Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "precision": "3",
+   "options": "currency",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Currency"
+  }
+ ],
+ "field_order": [
+  "instrument_section",
+  "company",
+  "instrument",
+  "instrument_column",
+  "legal_reference",
+  "review_date",
+  "origin_section",
+  "reference_type",
+  "reference_name",
+  "source_key",
+  "amended_from",
+  "origin_column",
+  "amount",
+  "currency"
+ ]
+}

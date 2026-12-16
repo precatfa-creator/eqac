@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="stylesheet" href="/assets/eqac/css/tajawal.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>المساعد الذكي — المركز الوطني لضمان الجودة</title>
+<link rel="icon" href="/assets/eqac/images/qaa/qaa-icon.png">
+<style>
+@font-face{font-family:"Portal Arabic";src:url(/assets/eqac/fonts/portal-arabic-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Portal Arabic";src:url(/assets/eqac/fonts/portal-arabic-700.woff) format("woff");font-weight:700;font-display:swap}
+:root{--bg:#ffffff;--text:#1f1e1c;--muted:#6f6a60;--line:#ece8df;--soft:#f6f4ef;--navy:#26334a;--gold:#c9a347;--font:Tajawal,"Portal Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font-family:var(--font);-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #e3c877;outline-offset:2px}
+header{flex:none;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand img{width:30px;height:30px}
+.brand strong{font-size:17px;font-weight:700;white-space:nowrap}
+.actions{display:flex;align-items:center;gap:6px}
+.icon-btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--text);text-decoration:none;font-size:14px}
+.icon-btn:hover{background:var(--soft)}
+.icon-btn svg{width:20px;height:20px;flex:none}
+.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:14px;font-weight:700;margin-inline-start:4px}
+main{flex:1;min-height:0;display:flex;flex-direction:column}
+deep-chat{flex:1;min-height:0;width:100%;direction:rtl}
+.disclaimer{flex:none;margin:0;padding:2px 16px 12px;text-align:center;font-size:12px;color:var(--muted)}
+.notice{margin:auto;color:var(--muted);text-align:center;padding:24px}
+@media (max-width:640px){
+  header{padding:0 8px}
+  .icon-btn .label{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="/assets/eqac/images/qaa/qaa-icon.png" alt="" width="30" height="30"><strong>المساعد الذكي</strong></div>
+  <div class="actions">
+    {% if configured %}
+    <button class="icon-btn" id="newChat" type="button" title="محادثة جديدة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      <span class="label">محادثة جديدة</span>
+    </button>
+    {% endif %}
+    <a class="icon-btn" href="/app" title="العودة إلى النظام">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      <span class="label">النظام</span>
+    </a>
+    <span class="avatar" title="{{ frappe.session.user }}" aria-hidden="true">{{ (first_name or "?")[0] | upper }}</span>
+  </div>
+</header>
+<main>
+{% if configured %}
+  <deep-chat id="chat">
+    <div class="intro">
+      <h1>مرحباً، {{ first_name }}</h1>
+      <p>كيف يمكنني مساعدتك اليوم؟</p>
+      <div class="suggestions">
+        <button type="button" data-prompt="اشرح مراحل إعداد الميزانية العامة للدولة باختصار."><strong>مراحل الميزانية العامة</strong><span>شرح مختصر للإعداد والاعتماد والتنفيذ</span></button>
+        <button type="button" data-prompt="صِغ مذكرة رسمية قصيرة لطلب اعتماد مالي إضافي لبند تشغيلي."><strong>صياغة مذكرة رسمية</strong><span>طلب اعتماد مالي إضافي</span></button>
+        <button type="button" data-prompt="لخّص النص التالي في نقاط واضحة:&#10;"><strong>تلخيص نص</strong><span>حوّل نصاً طويلاً إلى نقاط</span></button>
+        <button type="button" data-prompt="ترجم الفقرة التالية إلى الإنجليزية بلغة رسمية:&#10;"><strong>ترجمة رسمية</strong><span>من العربية إلى الإنجليزية</span></button>
+      </div>
+    </div>
+  </deep-chat>
+  <p class="disclaimer">قد يخطئ المساعد الذكي، فتحقّق من المعلومات المهمة. لا تُدخل بيانات سرية أو شخصية.</p>
+{% else %}
+  <p class="notice" role="status">خدمة المحادثة غير مهيأة بعد. راجع مدير النظام.</p>
+{% endif %}
+</main>
+{% if configured %}
+<script type="module" src="/assets/eqac/js/deep-chat/deepChat.bundle.js"></script>
+<script type="module">
+const chat = document.getElementById("chat");
+const font = getComputedStyle(document.body).fontFamily;
+chat.connect = {
+  url: "/api/method/eqac.www.ai_chat.chat",
+  method: "POST",
+  credentials: "same-origin",
+  headers: {"X-Frappe-CSRF-Token": {{ csrf_token | tojson }}},
+  stream: {simulation: 6},
+};
+chat.requestBodyLimits = {maxMessages: 20};
+// Frappe wraps whitelisted returns in {message: ...}; failed requests carry exc/_server_messages instead.
+chat.responseInterceptor = (r) => r.message || {error: "تعذر إتمام الطلب. أعد تحميل الصفحة وحاول مجدداً."};
+chat.errorMessages = {displayServiceErrorMessages: true};
+chat.scrollButton = true;
+chat.chatStyle = {width: "100%", height: "100%", border: "none", backgroundColor: "#ffffff", fontFamily: font};
+chat.avatars = {
+  ai: {src: "/assets/eqac/images/qaa/qaa-icon.png", styles: {avatar: {width: "28px", height: "28px", padding: "0"}, container: {marginTop: "2px"}}},
+  user: {styles: {container: {display: "none"}}},
+};
+chat.messageStyles = {
+  default: {
+    shared: {bubble: {fontSize: "16px", lineHeight: "1.9", marginTop: "18px"}},
+    user: {bubble: {backgroundColor: "#f2efe8", color: "#1f1e1c", borderRadius: "22px", padding: "10px 18px", maxWidth: "75%"}},
+    ai: {bubble: {backgroundColor: "transparent", color: "#1f1e1c", padding: "0 4px", maxWidth: "calc(100% - 40px)", width: "calc(100% - 40px)", minWidth: "0"}},  // 40px = avatar + gap
+  },
+  loading: {message: {styles: {bubble: {backgroundColor: "transparent", padding: "10px 4px"}}}},
+  error: {bubble: {backgroundColor: "#fbeceb", color: "#a13c32", borderRadius: "14px", padding: "10px 16px", fontSize: "15px", maxWidth: "100%"}},
+};
+chat.textInput = {
+  placeholder: {text: "اسأل المساعد الذكي…", style: {color: "#9b958a"}},
+  styles: {
+    container: {width: "100%", maxWidth: "768px", margin: "6px 16px 4px", padding: "8px 8px 8px 6px", borderRadius: "28px", border: "1px solid #e3dfd6", backgroundColor: "#ffffff", boxShadow: "0 4px 20px rgba(31,30,28,.06)"},
+    text: {fontSize: "16px", lineHeight: "1.7", padding: "6px 14px", paddingInlineEnd: "56px", maxHeight: "200px", color: "#1f1e1c"},
+    focus: {borderColor: "#c8c1b2"},
+  },
+};
+// Deep Chat 2.5.1 throws on submit when a custom svg `content` is given, so its own icon is tinted white instead.
+const round = (bg) => ({
+  container: {default: {backgroundColor: bg, borderRadius: "50%", width: "38px", height: "38px", padding: "0", display: "grid", placeItems: "center", marginBottom: "0"}},
+  svg: {styles: {default: {width: "20px", height: "20px", filter: "brightness(0) invert(1)"}}},
+});
+chat.submitButtonStyles = {
+  position: "inside-end",
+  submit: round("#26334a"),
+  loading: round("#26334a"),
+  stop: round("#26334a"),
+  disabled: round("#d9d4c9"),
+};
+chat.auxiliaryStyle = `
+  /* Deep Chat moves the intro child into its shadow root, so its styles live here. */
+  .intro { width: 100%; max-width: 768px; padding: 0 20px; margin: 0 auto; font-family: var(--font); direction: rtl; }
+  .intro h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 40px); font-weight: 700; line-height: 1.3; background: linear-gradient(to left, var(--navy), #4c6a9a 55%, var(--gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .intro p { margin: 0 0 28px; font-size: clamp(20px, 3.4vw, 28px); color: #b3ada2; line-height: 1.4; }
+  .suggestions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .suggestions button { font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-height: 84px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fff; color: var(--text); text-align: start; transition: background .15s, border-color .15s; }
+  .suggestions button:hover { background: var(--soft); border-color: #ddd7ca; }
+  .suggestions button:focus-visible { outline: 3px solid #e3c877; outline-offset: 2px; }
+  .suggestions strong { font-size: 15px; }
+  .suggestions span { font-size: 13px; color: var(--muted); }
+  @media (max-width: 640px) {
+    .suggestions { grid-template-columns: 1fr; }
+    .suggestions button { min-height: 0; }
+    .suggestions button:nth-child(n+3) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .suggestions button { transition: none; } }
+  #messages { padding: 8px 16px 24px; }
+  .inner-message-container { width: 100%; max-width: 768px; gap: 12px; }
+  .ai-message-text p { margin: 0 0 .7em; }
+  .ai-message-text > *:last-child { margin-bottom: 0; }
+  .ai-message-text ul, .ai-message-text ol { margin: .2em 0 .8em; padding-inline-start: 1.6em; }
+  .ai-message-text li { margin: .25em 0; }
+  .ai-message-text h1, .ai-message-text h2, .ai-message-text h3 { font-size: 1.1em; margin: 1em 0 .4em; line-height: 1.5; }
+  .ai-message-text a { color: #26334a; }
+  .ai-message-text code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: #f2efe8; padding: .1em .4em; border-radius: 6px; direction: ltr; unicode-bidi: isolate; }
+  .ai-message-text pre { background: #1f2430; color: #eef0f4; border-radius: 12px; padding: 14px 16px; overflow-x: auto; direction: ltr; text-align: left; line-height: 1.6; }
+  .ai-message-text pre code { background: none; padding: 0; color: inherit; }
+  .ai-message-text table { border-collapse: collapse; margin: .6em 0 1em; display: block; overflow-x: auto; }
+  .ai-message-text th, .ai-message-text td { border: 1px solid #e6e1d7; padding: 6px 12px; text-align: start; }
+  .ai-message-text th { background: #f6f4ef; }
+  .ai-message-text blockquote { margin: .6em 0; padding-inline-start: 12px; border-inline-start: 3px solid #e3c877; color: #5c574d; }
+  .ai-message-text hr { border: 0; border-top: 1px solid #ece8df; margin: 1em 0; }
+  #input { padding: 0 0 2px; }
+  /* Deep Chat anchors the button to a zero-width box just outside the pill (16px margin); pull it 10px inside the pill's end. */
+  .inside-end { inset-inline-end: auto; inset-inline-start: -64px; inset-block-end: 13px; }
+  #text-input { text-align: start; }
+  ::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-thumb { background: #ddd8ce; border-radius: 8px; }
+`;
+chat.addEventListener("click", (e) => {
+  // Clicks inside the shadow root reach the host retargeted; the composed path has the real button.
+  const button = e.composedPath().find((el) => el.matches?.(".suggestions button"));
+  if (!button) return;
+  const prompt = button.dataset.prompt;
+  // Prompts ending in a newline wait for the user to paste text; the rest are sent at once.
+  if (prompt.endsWith("\n")) {
+    const input = chat.shadowRoot.getElementById("text-input");
+    input.textContent = prompt;
+    chat.focusInput();
+  } else {
+    chat.submitUserMessage({text: prompt});
+  }
+});
+document.getElementById("newChat").addEventListener("click", () => {
+  chat.clearMessages(true);
+  chat.focusInput();
+});
+</script>
+{% endif %}
+</body>
+</html>

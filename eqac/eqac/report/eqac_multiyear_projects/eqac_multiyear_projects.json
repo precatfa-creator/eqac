@@ -1,0 +1,18 @@
+{
+ "doctype": "Report",
+ "name": "EQAC Multiyear Projects",
+ "report_name": "EQAC Multiyear Projects",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "EQAC",
+ "ref_doctype": "EQAC Project Budget",
+ "add_total_row": 0,
+ "roles": [
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "EQAC Budget Reviewer"
+  }
+ ]
+}

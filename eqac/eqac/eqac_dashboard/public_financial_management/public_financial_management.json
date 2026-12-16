@@ -1,0 +1,42 @@
+{
+ "cards": [
+  {
+   "card": "EQAC Revised Appropriation"
+  },
+  {
+   "card": "EQAC Outstanding Commitments"
+  },
+  {
+   "card": "EQAC Disbursed Amount"
+  },
+  {
+   "card": "EQAC Available Appropriation"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "EQAC Chapter Execution",
+   "width": "Full"
+  },
+  {
+   "chart": "EQAC Appropriation by Chapter",
+   "width": "Half"
+  },
+  {
+   "chart": "EQAC Monthly Collections",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-12-17 09:30:00.000000",
+ "dashboard_name": "Public Financial Management",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-17 09:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "EQAC",
+ "name": "Public Financial Management",
+ "owner": "Administrator"
+}

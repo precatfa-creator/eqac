@@ -1,0 +1,54 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Project Budget Year",
+ "engine": "InnoDB",
+ "permissions": [],
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "ceiling_section",
+   "fieldtype": "Section Break",
+   "label": "Annual Allocation"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Fiscal Year",
+   "columns": 4
+  },
+  {
+   "fieldname": "ceiling_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "planned",
+   "label": "Annual Ceiling",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "precision": "3",
+   "in_list_view": 1,
+   "options": "currency",
+   "columns": 6
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "read_only": 1,
+   "options": "Currency"
+  }
+ ],
+ "field_order": [
+  "ceiling_section",
+  "fiscal_year",
+  "ceiling_column",
+  "planned",
+  "currency"
+ ]
+}

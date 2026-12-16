@@ -1,0 +1,82 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Proposal Line",
+ "engine": "InnoDB",
+ "permissions": [],
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "request_section",
+   "fieldtype": "Section Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "code",
+   "label": "Classification Code",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 3
+  },
+  {
+   "fieldname": "requested",
+   "label": "Requested Amount",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "precision": "3",
+   "in_list_view": 1,
+   "options": "currency",
+   "columns": 3
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "hidden": 1,
+   "read_only": 1,
+   "options": "Currency"
+  },
+  {
+   "fieldname": "request_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "options": "Project",
+   "label": "Development Project"
+  },
+  {
+   "fieldname": "funding_source",
+   "fieldtype": "Data",
+   "label": "Funding Source"
+  },
+  {
+   "fieldname": "reason_section",
+   "fieldtype": "Section Break",
+   "label": "Request Rationale"
+  },
+  {
+   "fieldname": "justification",
+   "label": "Justification",
+   "fieldtype": "Small Text",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 4
+  }
+ ],
+ "field_order": [
+  "request_section",
+  "code",
+  "requested",
+  "currency",
+  "request_column",
+  "project",
+  "funding_source",
+  "reason_section",
+  "justification"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "chart_name": "EQAC Chapter Execution",
+ "chart_type": "Report",
+ "creation": "2026-12-16 23:30:00.000000",
+ "currency": "LYD",
+ "custom_options": "{\"barOptions\": {\"stacked\": 1}, \"axisOptions\": {\"shortenYAxisNumbers\": 1}}",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "dynamic_filters_json": "{\"company\": \"frappe.defaults.get_user_default(\\\"Company\\\")\", \"fiscal_year\": \"erpnext.utils.get_fiscal_year(frappe.datetime.get_today(), false, false)\", \"as_of\": \"frappe.datetime.get_today()\"}",
+ "empty_state_message": "No appropriations for this fiscal year yet.",
+ "filters_json": "{}",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-17 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EQAC",
+ "name": "EQAC Chapter Execution",
+ "owner": "Administrator",
+ "report_name": "EQAC Chapter Position",
+ "roles": [],
+ "timeseries": 0,
+ "type": "Bar",
+ "use_report_chart": 0,
+ "x_field": "chapter",
+ "y_axis": [
+  {
+   "color": "#2d3142",
+   "doctype": "Dashboard Chart Field",
+   "y_field": "disbursed"
+  },
+  {
+   "color": "#4f5d75",
+   "doctype": "Dashboard Chart Field",
+   "y_field": "unpaid"
+  },
+  {
+   "color": "#bf4520",
+   "doctype": "Dashboard Chart Field",
+   "y_field": "committed"
+  },
+  {
+   "color": "#e8a87c",
+   "doctype": "Dashboard Chart Field",
+   "y_field": "reserved"
+  },
+  {
+   "color": "#c9d1dc",
+   "doctype": "Dashboard Chart Field",
+   "y_field": "available"
+  }
+ ]
+}

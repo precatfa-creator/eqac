@@ -1,0 +1,396 @@
+{
+ "app": "eqac",
+ "doctype": "Workspace",
+ "module": "EQAC",
+ "name": "Public Financial Management",
+ "title": "Public Financial Management",
+ "label": "Public Financial Management",
+ "standard": 1,
+ "public": 1,
+ "icon": "landmark",
+ "type": "Workspace",
+ "roles": [
+  {
+   "role": "EQAC Finance Preparer"
+  },
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "EQAC Budget Reviewer"
+  },
+  {
+   "role": "EQAC Revenue Officer"
+  },
+  {
+   "role": "EQAC Revenue Reviewer"
+  },
+  {
+   "role": "EQAC Treasury Officer"
+  },
+  {
+   "role": "EQAC Treasury Reviewer"
+  }
+ ],
+ "shortcuts": [
+  {
+   "type": "URL",
+   "label": "EQAC User Manual",
+   "url": "/assets/eqac/manual/index.html",
+   "color": "Grey"
+  }
+ ],
+ "sidebar_items": [
+  {
+   "type": "Link",
+   "label": "EQAC Budget Proposal",
+   "link_to": "EQAC Budget Proposal",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Appropriation",
+   "link_to": "EQAC Appropriation",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Event",
+   "link_to": "EQAC Budget Event",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Position",
+   "link_to": "EQAC Budget Position",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Chapter Position",
+   "link_to": "EQAC Chapter Position",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Explorer",
+   "link_to": "EQAC Budget Explorer",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Project Budget",
+   "link_to": "EQAC Project Budget",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Multiyear Projects",
+   "link_to": "EQAC Multiyear Projects",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Assessment",
+   "link_to": "EQAC Revenue Assessment",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Receipt",
+   "link_to": "EQAC Revenue Receipt",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Reconciliation",
+   "link_to": "EQAC Revenue Reconciliation",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Treasury Record",
+   "link_to": "EQAC Treasury Record",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Treasury Exposure",
+   "link_to": "EQAC Treasury Exposure",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Finance Profile",
+   "link_to": "EQAC Finance Profile",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Government Entity",
+   "link_to": "Company",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Fiscal Year",
+   "link_to": "Fiscal Year",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Department",
+   "link_to": "Department",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Account",
+   "link_to": "Account",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "EQAC User Manual",
+   "link_type": "URL",
+   "url": "/assets/eqac/manual/index.html"
+  }
+ ],
+ "content": "[{\"id\": \"eqaccard0\", \"type\": \"card\", \"data\": {\"card_name\": \"EQAC Budget Planning\", \"col\": 4}}, {\"id\": \"eqaccard1\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}, {\"id\": \"eqaccard2\", \"type\": \"card\", \"data\": {\"card_name\": \"Development Projects\", \"col\": 4}}, {\"id\": \"eqaccard3\", \"type\": \"card\", \"data\": {\"card_name\": \"EQAC Revenue Management\", \"col\": 4}}, {\"id\": \"eqaccard4\", \"type\": \"card\", \"data\": {\"card_name\": \"EQAC Treasury Management\", \"col\": 4}}, {\"id\": \"eqaccard5\", \"type\": \"card\", \"data\": {\"card_name\": \"EQAC Finance Setup\", \"col\": 4}}, {\"id\": \"eqacmanual\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"EQAC User Manual\", \"col\": 4}}]",
+ "number_cards": [],
+ "charts": [],
+ "modified": "2026-12-17 09:30:00.000000",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "EQAC Budget Planning",
+   "link_count": 3,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Proposal",
+   "link_type": "DocType",
+   "link_to": "EQAC Budget Proposal",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Appropriation",
+   "link_type": "DocType",
+   "link_to": "EQAC Appropriation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Event",
+   "link_type": "DocType",
+   "link_to": "EQAC Budget Event",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Reports",
+   "link_count": 3,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Chapter Position",
+   "link_type": "Report",
+   "link_to": "EQAC Chapter Position",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Position",
+   "link_type": "Report",
+   "link_to": "EQAC Budget Position",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Budget Explorer",
+   "link_type": "Report",
+   "link_to": "EQAC Budget Explorer",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Development Projects",
+   "link_count": 2,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Project Budget",
+   "link_type": "DocType",
+   "link_to": "EQAC Project Budget",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Multiyear Projects",
+   "link_type": "Report",
+   "link_to": "EQAC Multiyear Projects",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "EQAC Revenue Management",
+   "link_count": 3,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Assessment",
+   "link_type": "DocType",
+   "link_to": "EQAC Revenue Assessment",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Receipt",
+   "link_type": "DocType",
+   "link_to": "EQAC Revenue Receipt",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Revenue Reconciliation",
+   "link_type": "Report",
+   "link_to": "EQAC Revenue Reconciliation",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "EQAC Treasury Management",
+   "link_count": 2,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Treasury Record",
+   "link_type": "DocType",
+   "link_to": "EQAC Treasury Record",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Treasury Exposure",
+   "link_type": "Report",
+   "link_to": "EQAC Treasury Exposure",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "EQAC Finance Setup",
+   "link_count": 5,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "EQAC Finance Profile",
+   "link_type": "DocType",
+   "link_to": "EQAC Finance Profile",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "Government Entity",
+   "link_type": "DocType",
+   "link_to": "Company",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "Fiscal Year",
+   "link_type": "DocType",
+   "link_to": "Fiscal Year",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "Department",
+   "link_type": "DocType",
+   "link_to": "Department",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "Account",
+   "link_type": "DocType",
+   "link_to": "Account",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  }
+ ]
+}

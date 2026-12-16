@@ -1,0 +1,187 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Revenue Receipt",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Revenue Officer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1
+  },
+  {
+   "role": "EQAC Revenue Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "create": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-RR-{#####}",
+ "fields": [
+  {
+   "fieldname": "receipt_section",
+   "fieldtype": "Section Break",
+   "label": "Receipt Details"
+  },
+  {
+   "fieldname": "company",
+   "label": "Government Entity",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Company",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Customer",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "receipt_number",
+   "label": "Receipt Number",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "receipt_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Fiscal Year",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "location",
+   "label": "Collection Location",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "officer",
+   "label": "Collection Officer",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "User"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Collection Details"
+  },
+  {
+   "fieldname": "assessment",
+   "label": "EQAC Revenue Assessment",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EQAC Revenue Assessment"
+  },
+  {
+   "fieldname": "payment_entry",
+   "label": "Payment Entry",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Payment Entry"
+  },
+  {
+   "fieldname": "payment_key",
+   "label": "Receipt Payment Key",
+   "fieldtype": "Data",
+   "reqd": 0,
+   "unique": 1,
+   "hidden": 1,
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "number_key",
+   "label": "Receipt Number Key",
+   "fieldtype": "Data",
+   "reqd": 0,
+   "unique": 1,
+   "hidden": 1,
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "no_copy": 1,
+   "read_only": 1,
+   "options": "EQAC Revenue Receipt"
+  },
+  {
+   "fieldname": "payment_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collected",
+   "label": "Collected Amount",
+   "fieldtype": "Currency",
+   "reqd": 0,
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1,
+   "options": "currency"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "Currency"
+  },
+  {
+   "fieldname": "collected_on",
+   "label": "Collected On",
+   "fieldtype": "Date",
+   "reqd": 0,
+   "read_only": 1,
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "receipt_section",
+  "company",
+  "customer",
+  "receipt_number",
+  "receipt_column",
+  "fiscal_year",
+  "location",
+  "officer",
+  "payment_section",
+  "assessment",
+  "payment_entry",
+  "payment_key",
+  "number_key",
+  "amended_from",
+  "payment_column",
+  "collected",
+  "currency",
+  "collected_on"
+ ]
+}

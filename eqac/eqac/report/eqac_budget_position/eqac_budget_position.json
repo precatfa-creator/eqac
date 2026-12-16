@@ -1,0 +1,14 @@
+{
+ "doctype": "Report",
+ "name": "EQAC Budget Position",
+ "report_name": "EQAC Budget Position",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "EQAC",
+ "ref_doctype": "EQAC Appropriation",
+ "add_total_row": 1,
+ "roles": [
+  {"role": "Accounts Manager"},
+  {"role": "EQAC Budget Reviewer"}
+ ]
+}

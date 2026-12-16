@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="stylesheet" href="/assets/eqac/css/tajawal.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<title>بوابة الاستعلامات الإلكترونية — المركز الوطني لضمان الجودة</title>
+<link rel="icon" href="/assets/eqac/images/qaa/qaa-icon.png">
+<style>
+@font-face{font-family:"Portal Arabic";src:url(/assets/eqac/fonts/portal-arabic-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Portal Arabic";src:url(/assets/eqac/fonts/portal-arabic-700.woff) format("woff");font-weight:700;font-display:swap}
+:root {
+  --background:#faf9f5; --surface:#fffefb; --text:#2b2925; --muted:#7d786d;
+  --line:#ebe7de; --soft:#f3f0e8; --clay:#26334a; --clay-dark:#1a2537;
+  --serif:Tajawal,"Portal Arabic",serif;
+  --error:#a13c32; --success:#5b6c4e; --radius:20px
+}
+*{box-sizing:border-box}
+html{min-height:100%;scrollbar-color:#d5cfc3 var(--background)}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--background);color:var(--text);font-family:Tajawal,"Portal Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.8;font-size:16px;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e3c877;outline-offset:3px}
+[hidden]{display:none!important}
+h2[tabindex="-1"]:focus{outline:none}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;gap:16px;background:var(--background);border-bottom:1px solid #eeeae2}
+.brand-logo{height:56px;width:auto;max-width:100%;object-fit:contain;display:block;flex:none}
+.brand-sep{width:1px;height:40px;background:var(--line);flex:none}
+.demo-badge{font-size:12px;font-weight:500;color:#7a5f1c;background:#f6efdc;border:1px solid #ecdcb0;border-radius:999px;padding:1px 9px;margin-inline-start:8px;vertical-align:middle}
+.assistant-icon img{width:24px;height:24px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-icon,.assistant-icon{display:grid;place-items:center;color:var(--clay);background:none;flex:none}
+.brand-icon{width:36px;height:36px;border-radius:11px}
+.doc-symbol{width:17px;height:21px;position:relative;border:1.7px solid currentColor;border-radius:3px}
+.doc-symbol:after{content:"";position:absolute;height:1.5px;background:currentColor;width:9px;left:2.5px;top:6px;box-shadow:0 5px 0 currentColor,0 10px 0 currentColor}
+.brand strong{display:block;font-size:16px;line-height:1.5;font-weight:700}
+.brand small{display:block;color:var(--muted);font-size:12px}
+.new-chat{display:flex;align-items:center;gap:8px;background:transparent;border:1px solid #e2ddd2;border-radius:10px;padding:6px 12px;color:#5a554b;line-height:1.75;font-size:14px}
+.new-chat:hover{background:#f2efe7}
+.plus{font-family:Tajawal,"Portal Arabic",Arial,sans-serif;font-size:21px;line-height:1.2}
+main{width:min(1080px,calc(100% - 72px));margin-inline:auto;flex:1;display:flex;flex-direction:column;padding:42px 0 60px}
+main.is-start{justify-content:center;padding-block:50px 85px}
+.welcome{text-align:center;margin:0 0 37px}
+.welcome h1{margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:clamp(34px,3.6vw,50px);line-height:1.6;color:#2b2925;display:inline-flex;align-items:center;gap:14px}
+.welcome-mark{width:40px;height:40px;flex:none}
+.welcome p{margin:0;color:var(--muted);font-size:16px}
+.composer{width:100%;background:var(--surface);border:1px solid #e6e1d7;box-shadow:0 1px 2px #3c2f1a0a,0 12px 32px -16px #3c2f1a1f;border-radius:20px;padding:24px 28px 22px}
+.top-fields{display:grid;grid-template-columns:minmax(205px,.85fr) minmax(0,1.65fr);gap:22px;align-items:start}
+.field-label{display:block;font-size:14px;font-weight:700;color:#5e574d;margin-bottom:9px}
+.select-wrap{position:relative}
+.select-wrap:after{content:"";position:absolute;width:8px;height:8px;border-right:1.5px solid #888072;border-bottom:1.5px solid #888072;transform:rotate(45deg);top:18px;left:15px;pointer-events:none}
+.select-wrap select{appearance:none;width:100%;height:48px;border:1px solid #e0dacf;border-radius:10px;background:#fbfaf6;padding:8px 13px 8px 32px;color:var(--text);outline:none;cursor:pointer;font-size:15px}
+.select-wrap select:focus{border-color:#c9a43f}
+.methods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.method{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border:1px solid #e7e1d6;background:transparent;color:#726b5f;white-space:nowrap;font-size:14px;line-height:1.5;border-radius:10px;padding:8px 6px;transition:background .16s,border-color .16s}
+.method:hover{background:#f7f3ed}
+.method.selected{background:#faf3df;border-color:#d7b047;color:#1a2537;font-weight:700}
+.micon{width:16px;height:16px;position:relative;flex:none;display:block;line-height:16px}
+.i-reg{font-family:Tajawal,"Portal Arabic",Arial,sans-serif;font-size:21px}
+.i-name:before{content:"";width:6px;height:6px;position:absolute;border:1.3px solid currentColor;border-radius:50%;left:4px;top:0}
+.i-name:after{content:"";width:14px;height:7px;position:absolute;border:1.3px solid currentColor;border-radius:8px 8px 2px 2px;bottom:0;left:0}
+.i-id{border:1.3px solid currentColor;border-radius:2px;height:11px}
+.i-id:after{content:"";position:absolute;left:3px;right:3px;top:3px;height:1px;background:currentColor;box-shadow:0 3px 0 currentColor}
+.i-qr i{width:6px;height:6px;border:1.3px solid currentColor;position:absolute;border-radius:1px}
+.i-qr i:nth-child(1){left:0;top:0}.i-qr i:nth-child(2){right:0;top:0}.i-qr i:nth-child(3){left:0;bottom:0}.i-qr:after{content:"";width:4px;height:4px;background:currentColor;position:absolute;bottom:0;right:0}
+.input-area{margin-top:23px;padding-top:20px;border-top:1px solid #ede9e1}
+.composer-input{display:flex;align-items:center;gap:13px;min-height:62px;background:#fbfaf7;border:1px solid #ded8cd;border-radius:13px;padding:6px 7px 6px 13px}
+.composer-input:focus-within{border-color:#c9a43f;box-shadow:0 0 0 3px #f6ecd0}
+.composer-input input{flex:1;min-width:0;border:0;background:none;color:var(--text);outline:none!important;text-align:right;font-size:18px;height:48px;padding:0 7px}
+.composer-input input::placeholder{color:#aaa397;font-size:16px}
+.primary{background:var(--clay);color:white;border:1px solid var(--clay);min-height:43px;border-radius:10px;padding:9px 16px;display:inline-flex;justify-content:center;align-items:center;gap:11px;font-size:14px;font-weight:700;white-space:nowrap;transition:background .2s,border .2s}
+.primary:hover:not(:disabled){background:var(--clay-dark);border-color:var(--clay-dark)}
+.send-arrow{font-family:Tajawal,"Portal Arabic",Arial,sans-serif;font-size:23px;font-weight:400;line-height:1}
+.help-line{color:#918a7d;font-size:13px;margin:11px 4px 0;display:flex;align-items:center;gap:8px;line-height:1.65}
+.lock{width:11px;height:9px;position:relative;flex:none;border:1.3px solid currentColor;border-radius:2px;margin-top:4px}
+.lock:before{content:"";position:absolute;top:-6px;left:1.5px;width:5px;height:5px;border:1.3px solid currentColor;border-bottom:none;border-radius:5px 5px 0 0}
+.error{font-size:14px;color:var(--error);background:#fff2ef;border:1px solid #efcfc5;border-radius:9px;padding:9px 12px;margin:12px 0 0}
+.privacy-note{text-align:center;color:#9b9487;font-size:13px;margin-top:20px}
+.transcript{display:flex;flex-direction:column;gap:27px;margin:2px auto 0;width:100%;max-width:960px}
+.user-message{display:flex;justify-content:flex-start}
+.user-bubble{background:#f0ece4;border:1px solid #e9e2d6;border-radius:17px 5px 17px 17px;padding:14px 19px;max-width:84%;font-size:16px;line-height:1.65}
+.user-bubble strong{display:block;font-weight:700}
+.user-bubble span{display:block;font-size:14px;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+.assistant-message{display:flex;align-items:flex-start;gap:14px}
+.assistant-icon{width:36px;height:36px;border-radius:11px;margin-top:4px}
+.assistant-icon .doc-symbol{transform:scale(.85)}
+.message-content{flex:1;min-width:0}
+.message-content h2{font-family:var(--serif);font-size:25px;line-height:1.6;margin:0 0 4px;font-weight:500}
+.message-content>p{color:var(--muted);font-size:15px;margin:0 0 19px}
+.chat-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:27px 30px;box-shadow:0 1px 2px #3c2f1a0a,0 12px 32px -18px #3c2f1a1a}
+.assistant-message,.user-message{animation:rise .35s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.otp-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;direction:ltr;max-width:465px;margin:0 0 20px}
+.otp-grid input{width:100%;min-width:0;height:62px;text-align:center;font-family:Tajawal,"Portal Arabic",Arial,sans-serif;font-weight:400;font-size:30px;background:#fbfaf6;color:var(--text);border:1px solid #dfd8ca;border-radius:12px;outline:none}
+.otp-grid input:focus{border-color:#c9a43f;box-shadow:0 0 0 3px #f6ecd0}
+.otp-card .primary{min-width:200px;min-height:47px}
+.otp-actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:14px;color:var(--muted);margin-top:18px}
+.text-btn{border:0;background:none;color:var(--clay);padding:4px 0;font-weight:700;font-size:14px}
+.text-btn:disabled{color:var(--muted)}
+.verify-message .error{margin:0 0 15px}
+.verified-note{font-size:14px;color:#6c785d;display:flex;gap:7px;align-items:center;margin:-6px 0 18px}
+.result-summary,.certificate-status{display:flex;align-items:center;justify-content:space-between;gap:17px;padding:18px 21px;margin-bottom:24px;border:1px solid #e2e2d7;background:#f4f4ed;border-radius:13px}
+.eyebrow{font-size:13px;color:var(--muted);display:block}
+.result-summary strong{font-family:var(--serif);font-size:36px;font-weight:400;color:#525d43;line-height:1.45;display:block}
+.certificate-status strong{font-size:22px;display:block;font-weight:700}
+.pass{border:1px solid #d8decc;background:#eaf0df;color:var(--success);font-size:14px;border-radius:7px;padding:5px 12px;font-weight:700;white-space:nowrap}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:20px 25px;margin:0 0 25px}
+.meta dt{font-size:13px;color:var(--muted)}.meta dd{font-weight:700;font-size:16px;margin:3px 0 0;overflow-wrap:anywhere}
+.result-table{width:100%;border-collapse:collapse;font-size:15px}
+.result-table th{text-align:right;background:#f5f2ec;padding:12px;color:#777064;font-size:13px;font-weight:700}
+.result-table td{padding:12px;border-bottom:1px solid var(--line)}.result-table td:not(:first-child),.result-table th:not(:first-child){text-align:center}
+.result-table tfoot td{font-weight:700;background:#f8f6f1}
+.result-table td:nth-child(2){direction:ltr}
+.result-buttons{display:flex;gap:10px;margin-top:25px}
+.secondary{display:inline-flex;justify-content:center;align-items:center;gap:6px;border:1px solid #ded8cd;background:var(--surface);color:#655c4e;min-height:43px;border-radius:10px;font-size:14px;padding:8px 14px;font-weight:700}
+.secondary:hover{background:#f6f2ea}.result-buttons .primary,.result-buttons .secondary{min-width:136px}
+.scan-box{border:1px dashed #e0d7c7;border-radius:12px;background:#faf7f0;margin-top:20px;padding:18px}
+.scan-copy strong{font-size:15px}.scan-copy p{font-size:14px;color:var(--muted);margin:4px 0 13px}
+.scan-actions{display:flex;gap:10px}.scan-note{color:#8e7760;font-size:14px;margin:10px 0 0}
+.camera-area{position:relative;isolation:isolate;overflow:hidden;border-radius:10px;background:#292722;margin-top:15px;min-height:140px}
+.camera-area video{width:100%;max-height:300px;object-fit:cover;display:block}
+.scan-target{position:absolute;pointer-events:none;top:50%;left:50%;width:115px;height:115px;border:2px solid #fbf4e5;border-radius:12px;transform:translate(-50%,-50%);box-shadow:0 0 0 180px #0002}
+.camera-close{position:absolute;bottom:12px;right:12px;min-height:33px;padding:4px 12px}
+footer{text-align:center;padding:18px 20px 22px;color:#938b7d;font-size:13px;line-height:1.6}
+@media(min-width:1500px){main{width:min(1160px,calc(100% - 100px))}.composer{padding:29px 34px 27px}}
+@media(max-width:1010px){main{width:calc(100% - 60px)}.top-fields{grid-template-columns:1fr;gap:16px}.methods{gap:9px}.welcome{margin-bottom:30px}}
+@media(max-width:600px){header{height:65px;padding:0 19px}.brand-icon{width:34px;height:34px}.brand strong{font-size:14px}.brand small{font-size:12px}.new-chat{padding:6px 9px;font-size:13px}.new-chat .plus{font-size:17px}main{width:calc(100% - 32px);padding-top:29px}main.is-start{padding-block:34px 45px}.welcome{margin-bottom:25px}.welcome h1{font-size:42px}.welcome p{font-size:14px}.composer{padding:19px 16px;border-radius:19px}.methods{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.method{font-size:14px}.input-area{margin-top:18px;padding-top:17px}.composer-input{min-height:57px;gap:5px;padding:5px}.composer-input input{font-size:16px;min-height:43px;padding:0 5px}.composer-input input::placeholder{font-size:14px}.composer-input .primary{padding:8px 11px;font-size:13px;gap:5px}.send-arrow{font-size:20px}.privacy-note{font-size:12px;margin-top:16px}.assistant-message{gap:8px}.assistant-icon{width:29px;height:29px;margin-top:3px}.assistant-icon .doc-symbol{transform:scale(.7)}.message-content h2{font-size:23px}.message-content>p{font-size:14px}.chat-card{padding:17px 14px;border-radius:15px}.otp-grid{gap:6px}.otp-grid input{height:51px;font-size:23px;border-radius:8px}.otp-card .primary{width:100%;min-width:0}.otp-actions{gap:5px;font-size:13px}.otp-actions .text-btn{font-size:13px}.meta{gap:13px}.meta dd{font-size:14px}.result-table th,.result-table td{font-size:13px;padding:10px 5px}.result-buttons{display:grid;grid-template-columns:1fr 1fr;gap:7px}.result-buttons .primary,.result-buttons .secondary{min-width:0;font-size:13px;padding:8px}.result-summary,.certificate-status{padding:15px}.certificate-status strong{font-size:17px}.user-bubble{max-width:94%;font-size:15px}}
+@media(max-width:600px){.brand-logo{height:38px}.brand-sep,.brand>div{display:none}.welcome-mark{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{header,footer,.welcome,.composer,.privacy-note,.user-message,.assistant-icon,.verify-message,.verified-note,.result-buttons{display:none!important}body{background:white;color:black}main{width:100%;padding:0}.transcript{max-width:100%;margin:0}.chat-card{padding:0;border:none;box-shadow:none}.result-summary,.certificate-status{background:white}}
+/* Styled, keyboard-accessible inquiry dropdown. */
+.select-wrap:after{display:none}
+.service-trigger{width:100%;height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fbfaf6;border:1px solid #e0dacf;border-radius:10px;color:var(--text);padding:0 13px;font-size:15px;text-align:right;transition:border-color .16s,background .16s,box-shadow .16s}
+.service-trigger:hover{background:#f7f4ee;border-color:#cfc6b8}
+.service-trigger[aria-expanded="true"]{border-color:#c9a43f;box-shadow:0 0 0 3px #f6ecd0;background:var(--surface)}
+.service-selected{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.service-chevron{width:8px;height:8px;border-left:1.5px solid #81786c;border-bottom:1.5px solid #81786c;transform:translateY(-2px) rotate(-45deg);flex:none;margin-left:2px;transition:transform .18s}
+.service-trigger[aria-expanded="true"] .service-chevron{transform:translateY(2px) rotate(135deg)}
+.service-menu{position:absolute;inset-inline:0;top:calc(100% + 8px);z-index:30;padding:6px;border:1px solid #e4ddd0;border-radius:13px;background:#fffefa;box-shadow:0 10px 28px rgba(69,52,33,.10),0 2px 5px rgba(69,52,33,.035);animation:menu-enter .15s ease}
+@keyframes menu-enter{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+.service-option{width:100%;min-height:43px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:0;border-radius:8px;padding:9px 11px;background:transparent;color:#5f574b;text-align:right;font-size:14px;line-height:1.65;font-weight:400;transition:background .13s,color .13s}
+.service-option:hover,.service-option:focus-visible{background:#f4f0e9;outline:none}
+.service-option[aria-selected="true"]{background:#faf3df;color:#1a2537;font-weight:700}
+.service-option[aria-selected="true"]:focus-visible{box-shadow:inset 0 0 0 1px #c9a43f}
+.option-check{flex:none;width:11px;height:6px;border-left:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:translateY(-2px) rotate(-45deg);opacity:0;margin-left:3px}
+.service-option[aria-selected="true"] .option-check{opacity:1}
+@media(prefers-reduced-motion:reduce){.service-menu{animation:none}.service-chevron{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img class="brand-logo" src="/assets/eqac/images/qaa/qaa-logo.png?v=2" width="802" height="120" alt="المركز الوطني لضمان جودة واعتماد المؤسسات التعليمية والتدريبية"><span class="brand-sep" aria-hidden="true"></span><div><strong>بوابة الاستعلامات الإلكترونية{% if demo %}<span class="demo-badge">وضع تجريبي</span>{% endif %}</strong><small>الخدمات الأكاديمية</small></div></div>
+  <button class="new-chat" id="newChat" type="button"><span class="plus" aria-hidden="true">+</span> استعلام جديد</button>
+</header>
+<main id="main" class="is-start">
+  <section class="welcome" id="welcome">
+    <h1><img class="welcome-mark" src="/assets/eqac/images/qaa/qaa-icon.png" alt="">ما الذي تودّ الاستعلام عنه؟</h1>
+    <p>استعلم عن نتائجك أو شهاداتك أو وثائقك الأكاديمية بسهولة.</p>
+  </section>
+  <section class="composer" id="step1" aria-label="بيانات الاستعلام">
+    <form id="lookupForm" novalidate>
+      <div class="top-fields">
+        <div><label class="field-label" id="serviceLabel" for="serviceTrigger">نوع الاستعلام</label><div class="select-wrap" id="serviceDropdown">
+          <select id="service" required hidden><option value="result">النتيجة الأكاديمية</option><option value="graduation">شهادة التخرج</option><option value="statement">إفادة دراسية</option><option value="training">شهادة إتمام دورة تدريبية</option></select>
+          <button type="button" id="serviceTrigger" class="service-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="serviceMenu" aria-labelledby="serviceLabel serviceSelected"><span id="serviceSelected" class="service-selected">النتيجة الأكاديمية</span><span class="service-chevron" aria-hidden="true"></span></button>
+          <div id="serviceMenu" class="service-menu" role="listbox" aria-labelledby="serviceLabel" hidden>
+            <button type="button" class="service-option" role="option" aria-selected="true" tabindex="-1" data-service="result">النتيجة الأكاديمية<span class="option-check" aria-hidden="true"></span></button>
+            <button type="button" class="service-option" role="option" aria-selected="false" tabindex="-1" data-service="graduation">شهادة التخرج<span class="option-check" aria-hidden="true"></span></button>
+            <button type="button" class="service-option" role="option" aria-selected="false" tabindex="-1" data-service="statement">إفادة دراسية<span class="option-check" aria-hidden="true"></span></button>
+            <button type="button" class="service-option" role="option" aria-selected="false" tabindex="-1" data-service="training">شهادة إتمام دورة تدريبية<span class="option-check" aria-hidden="true"></span></button>
+          </div>
+        </div></div>
+        <div><label class="field-label" id="methodLabel">طريقة البحث</label><div class="methods" role="group" aria-labelledby="methodLabel">
+          <button type="button" class="method selected" data-method="registration" aria-pressed="true"><span class="micon i-reg" aria-hidden="true">#</span>رقم القيد</button>
+          <button type="button" class="method" data-method="name" aria-pressed="false"><span class="micon i-name" aria-hidden="true"></span>الاسم الكامل</button>
+          <button type="button" class="method" data-method="national" aria-pressed="false"><span class="micon i-id" aria-hidden="true"></span>الرقم الوطني</button>
+          <button type="button" class="method" data-method="qr" aria-pressed="false"><span class="micon i-qr" aria-hidden="true"><i></i><i></i><i></i></span>مسح QR</button>
+        </div></div>
+      </div>
+      <div id="qrTools" hidden><div class="scan-box">
+        <div class="scan-copy"><strong>مسح رمز QR</strong><p>وجّه الكاميرا نحو الرمز، أو اختر صورة واضحة له.</p></div>
+        <div class="scan-actions"><button class="secondary" id="openCamera" type="button">فتح الكاميرا</button><button class="secondary" id="uploadQR" type="button">اختيار صورة</button><input type="file" accept="image/*" id="qrFile" hidden></div>
+        <div id="cameraArea" class="camera-area" hidden><video id="qrVideo" autoplay muted playsinline></video><div class="scan-target" aria-hidden="true"></div><button class="secondary camera-close" type="button" id="closeCamera">إغلاق الكاميرا</button></div>
+        <p id="scanNote" class="scan-note" role="status" hidden></p>
+      </div></div>
+      <div class="input-area">
+        <label class="field-label" id="inputLabel" for="registration">رقم القيد</label>
+        <div class="composer-input"><input id="registration" name="identifier" type="text" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="أدخل رقم القيد" dir="ltr" required><button class="primary" id="lookupBtn" type="submit">متابعة <span class="send-arrow" aria-hidden="true">←</span></button></div>
+        <span class="help-line" id="inputHint">أدخل الرقم كما هو مسجل لدى المؤسسة.</span>
+        <div class="error" id="lookupError" role="alert" hidden></div>
+      </div>
+    </form>
+  </section>
+  <div class="privacy-note" id="privacyNote">التحقق من البريد الإلكتروني مطلوب قبل عرض البيانات.</div>
+  <div class="transcript" id="transcript" hidden>
+    <div class="user-message"><div class="user-bubble"><strong id="queryService"></strong><span id="queryDetail"></span></div></div>
+    <section class="assistant-message verify-message" id="step2" hidden aria-label="التحقق من البريد الإلكتروني">
+      <div class="assistant-icon" aria-hidden="true"><img src="/assets/eqac/images/qaa/qaa-icon.png" alt=""></div>
+      <div class="message-content">
+        <h2>لنُكمل التحقق من هويتك</h2>
+        <p>أدخل رمز التحقق المكوّن من 6 أرقام المرسل إلى <bdi id="otpEmail" dir="ltr">بريدك الإلكتروني المسجل</bdi>.</p>
+        <div class="chat-card otp-card">
+          <form id="otpForm" novalidate>
+            <label class="field-label" for="otp0">رمز التحقق</label>
+            <div class="otp-grid" id="otpGrid" role="group" aria-label="رمز التحقق المكوّن من ستة أرقام">
+              <input id="otp0" aria-label="الرقم الأول" inputmode="numeric" autocomplete="one-time-code" maxlength="6"><input aria-label="الرقم الثاني" inputmode="numeric" maxlength="1"><input aria-label="الرقم الثالث" inputmode="numeric" maxlength="1"><input aria-label="الرقم الرابع" inputmode="numeric" maxlength="1"><input aria-label="الرقم الخامس" inputmode="numeric" maxlength="1"><input aria-label="الرقم السادس" inputmode="numeric" maxlength="1">
+            </div>
+            <div class="error" id="otpError" role="alert" hidden></div>
+            {% if demo %}<p class="verified-note">وضع تجريبي: أي رمز من 6 أرقام مقبول، والرمز الحقيقي مرسل بالبريد للعرض.</p>{% endif %}
+            <button class="primary" id="verifyBtn" type="submit">تحقق واعرض البيانات <span class="send-arrow" aria-hidden="true">←</span></button>
+          </form>
+          <div class="otp-actions"><span>لم يصلك الرمز؟ <button type="button" class="text-btn" id="resendBtn" disabled>إعادة الإرسال</button> <span id="countdown"></span></span><button type="button" class="text-btn" id="backBtn">تعديل بيانات البحث</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="assistant-message" id="step3" hidden aria-label="البيانات المطلوبة">
+      <div class="assistant-icon" aria-hidden="true"><img src="/assets/eqac/images/qaa/qaa-icon.png" alt=""></div>
+      <div class="message-content">
+        <h2 id="resultTitle" tabindex="-1">نتيجتك الأكاديمية</h2>
+        <p>بيانات تجريبية للعرض فقط، وليست سجلات حقيقية.</p>
+        <div class="chat-card">
+          <div id="academicView">
+            <div class="result-summary"><div><span class="eyebrow">المعدل العام</span><strong data-f="average"></strong></div><span class="pass" data-f="status"></span></div>
+            <dl class="meta"><div><dt>اسم الطالب</dt><dd data-f="name"></dd></div><div><dt>رقم القيد</dt><dd data-f="reg" dir="ltr" style="text-align:right">—</dd></div><div><dt>البرنامج الدراسي</dt><dd data-f="program"></dd></div><div><dt>الفصل الدراسي</dt><dd data-f="term"></dd></div></dl>
+            <table class="result-table"><thead><tr><th>المقرر الدراسي</th><th>الدرجة</th><th>التقدير</th></tr></thead><tbody id="courses"></tbody><tfoot id="coursesTotal"></tfoot></table>
+          </div>
+          <div id="certificateView" hidden>
+            <div class="certificate-status"><div><span class="eyebrow">نوع الوثيقة</span><strong data-f="type">—</strong></div><span class="pass" data-f="status"></span></div>
+            <dl class="meta"><div><dt>اسم صاحب الوثيقة</dt><dd data-f="name"></dd></div><div><dt>رقم القيد</dt><dd data-f="reg" dir="ltr" style="text-align:right">—</dd></div><div><dt>رقم الشهادة</dt><dd data-f="number" dir="ltr" style="text-align:right"></dd></div><div><dt>تاريخ الإصدار</dt><dd data-f="issued" dir="ltr" style="text-align:right"></dd></div><div><dt>البرنامج</dt><dd data-f="program"></dd></div><div><dt>الجهة المصدرة</dt><dd data-f="issuer"></dd></div></dl>
+            <div class="help-line">بيانات الاستعلام ليست نسخة رسمية من الوثيقة.</div>
+          </div>
+          <div class="result-buttons"><button class="primary" id="printBtn" type="button">طباعة البيانات</button><button class="secondary" id="resetBtn" type="button">استعلام آخر</button></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><span>الخدمات الأكاديمية الإلكترونية · المركز الوطني لضمان الجودة</span></footer>
+<script>window.frappe={};</script>
+<!-- csrf_token -->
+<script>
+(() => {
+  "use strict";
+  // DEMO ONLY: eqac/www/results.py emails a real OTP to the demo recipient set in
+  // EQAC Result Portal Settings and returns synthetic results. No real records.
+  const $=id=>document.getElementById(id);
+  const DEMO={{ 1 if demo else 0 }};
+  async function api(method,args){
+    const r=await fetch("/api/method/eqac.www.results."+method,{method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json","X-Frappe-CSRF-Token":window.frappe.csrf_token||""},
+      body:JSON.stringify(args)});
+    const data=await r.json().catch(()=>({}));
+    if(r.ok)return data.message;
+    let msg="تعذّر إكمال الطلب. حاول مرة أخرى.";
+    if(r.status===429)msg="طلبات كثيرة. انتظر قليلاً ثم حاول مجدداً.";
+    try{msg=JSON.parse(JSON.parse(data._server_messages)[0]).message||msg;}catch(_){}
+    throw new Error(msg);
+  }
+  async function busy(btn,fn){btn.disabled=true;try{return await fn();}finally{btn.disabled=false;}}
+  const methods={
+    registration:{label:"رقم القيد",placeholder:"أدخل رقم القيد",hint:"أدخل الرقم كما هو مسجل لدى المؤسسة.",mode:"numeric",dir:"ltr",max:20},
+    name:{label:"الاسم الكامل",placeholder:"أدخل الاسم الكامل",hint:"اكتب اسمك كما هو مسجل في وثائق المؤسسة.",mode:"text",dir:"rtl",max:120},
+    national:{label:"الرقم الوطني",placeholder:"أدخل الرقم الوطني",hint:"يجب أن يتكوّن الرقم الوطني من 12 رقمًا وأن يبدأ بـ 1 أو 2.",mode:"numeric",dir:"ltr",max:2048},
+    qr:{label:"محتوى رمز QR",placeholder:"امسح الرمز أو أدخل محتواه",hint:"يمكنك إدخال محتوى الرمز يدوياً إذا تعذّر المسح.",mode:"text",dir:"ltr",max:2048}
+  };
+  const services={result:"النتيجة الأكاديمية",graduation:"شهادة التخرج",statement:"إفادة دراسية",training:"شهادة إتمام دورة تدريبية"};
+  const methodButtons=[...document.querySelectorAll("[data-method]")];
+  const otpInputs=[...document.querySelectorAll("#otpGrid input")];
+  const normalize=s=>String(s).replace(/[٠-٩]/g,n=>String(n.charCodeAt(0)-1632)).replace(/[۰-۹]/g,n=>String(n.charCodeAt(0)-1776));
+  let method="registration",request=null,token=null,stage=1,stream=null,generation=0,timer=null,readyAt=0;
+  function notice(id,value=""){$(id).textContent=value;$(id).hidden=!value;}
+  function setMethod(next,focus=false){
+    if(!methods[next]||stage!==1)return;
+    stopCamera();method=next;
+    const m=methods[next],input=$("registration");
+    input.value="";input.placeholder=m.placeholder;input.inputMode=m.mode;input.maxLength=m.max;input.dir=m.dir;
+    $("inputLabel").textContent=m.label;$("inputHint").textContent=m.hint;
+    $("qrTools").hidden=next!=="qr";notice("lookupError");notice("scanNote");
+    methodButtons.forEach(b=>{const selected=b.dataset.method===next;b.classList.toggle("selected",selected);b.setAttribute("aria-pressed",String(selected));});
+    if(focus&&next!=="qr")input.focus();
+  }
+  function stopCamera(){
+    generation++;
+    if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}
+    $("qrVideo").srcObject=null;$("cameraArea").hidden=true;$("openCamera").disabled=false;
+  }
+  function showStage(next){
+    stage=next;stopCamera();closeServiceMenu();
+    $("main").classList.toggle("is-start",next===1);
+    $("welcome").hidden=next!==1;$("step1").hidden=next!==1;$("privacyNote").hidden=next!==1;
+    $("transcript").hidden=next===1;$("step2").hidden=next!==2;$("step3").hidden=next!==3;
+    if(next!==2){clearInterval(timer);timer=null;}
+  }
+  function reset(keep=false){
+    showStage(1);request=null;notice("lookupError");notice("otpError");notice("scanNote");
+    otpInputs.forEach(x=>x.value="");
+    token=null;fill({});
+    $("queryService").textContent="";$("queryDetail").textContent="";
+    if(!keep){$("service").value="result";syncService();setMethod("registration");}closeServiceMenu();
+    $("registration").focus();
+  }
+  function startCooldown(){
+    clearInterval(timer);readyAt=Date.now()+60000;
+    function update(){
+      const seconds=Math.max(0,Math.ceil((readyAt-Date.now())/1000));
+      $("resendBtn").disabled=seconds>0;
+      $("countdown").textContent=seconds?"("+String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0")+")":"";
+      if(!seconds){clearInterval(timer);timer=null;}
+    }
+    update();timer=setInterval(update,250);
+  }
+  methodButtons.forEach(b=>b.addEventListener("click",()=>setMethod(b.dataset.method,true)));
+  $("registration").addEventListener("input",()=>notice("lookupError"));
+  const serviceOptions=[...document.querySelectorAll(".service-option")];
+  function syncService(){
+    const value=$("service").value;
+    $("serviceSelected").textContent=services[value]||services.result;
+    serviceOptions.forEach(option=>option.setAttribute("aria-selected",String(option.dataset.service===value)));
+  }
+  function closeServiceMenu(returnFocus=false){
+    $("serviceMenu").hidden=true;
+    $("serviceTrigger").setAttribute("aria-expanded","false");
+    if(returnFocus)$("serviceTrigger").focus();
+  }
+  function openServiceMenu(){
+    if(stage!==1)return;
+    $("serviceMenu").hidden=false;
+    $("serviceTrigger").setAttribute("aria-expanded","true");
+    (serviceOptions.find(option=>option.dataset.service===$("service").value)||serviceOptions[0]).focus();
+  }
+  function chooseService(option){
+    $("service").value=option.dataset.service;syncService();notice("lookupError");closeServiceMenu(true);
+  }
+  $("serviceTrigger").addEventListener("click",()=>{
+    if($("serviceMenu").hidden)openServiceMenu();else closeServiceMenu(true);
+  });
+  $("serviceTrigger").addEventListener("keydown",e=>{
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();openServiceMenu();}
+    else if(e.key==="Escape"){e.preventDefault();closeServiceMenu(true);}
+  });
+  serviceOptions.forEach((option,index)=>{
+    option.addEventListener("click",()=>chooseService(option));
+    option.addEventListener("keydown",e=>{
+      let target=null;
+      if(e.key==="ArrowDown")target=(index+1)%serviceOptions.length;
+      else if(e.key==="ArrowUp")target=(index+serviceOptions.length-1)%serviceOptions.length;
+      else if(e.key==="Home")target=0;
+      else if(e.key==="End")target=serviceOptions.length-1;
+      else if(e.key==="Escape"){e.preventDefault();closeServiceMenu(true);return;}
+      else if(e.key==="Enter"||e.key===" "){e.preventDefault();chooseService(option);return;}
+      if(target!==null){e.preventDefault();serviceOptions[target].focus();}
+    });
+  });
+  document.addEventListener("pointerdown",e=>{if(!$("serviceDropdown").contains(e.target))closeServiceMenu();});
+  $("serviceDropdown").addEventListener("focusout",()=>setTimeout(()=>{
+    if(!$("serviceDropdown").contains(document.activeElement))closeServiceMenu();
+  },0));
+  $("service").addEventListener("change",()=>{syncService();notice("lookupError");});
+  $("lookupForm").addEventListener("submit",async e=>{
+    e.preventDefault();if(stage!==1)return;notice("lookupError");
+    const service=$("service").value;let value=$("registration").value;
+    if(method==="national")value=normalize(value);
+    else value=value.trim();
+    if(method==="registration")value=normalize(value).replace(/\s/g,"");
+    if(method==="name")value=value.replace(/\s+/g," ");
+    let error="";
+    if(!services[service])error="يرجى اختيار نوع الاستعلام.";
+    else if(method==="national"&&!/^[12][0-9]{11}$/.test(value))error=methods.national.hint;
+    else if(!value||value.length>2048)error="أدخل بيانات البحث.";
+    else if(DEMO);
+    else if(method==="registration"&&!/^\d{4,20}$/.test(value))error="أدخل رقم قيد صحيحاً باستخدام الأرقام.";
+    else if(method==="name"&&(value.split(" ").length<3||!/^\p{L}[\p{L}\p{M} .'-]{2,119}$/u.test(value)))error="أدخل اسمك الكامل دون أرقام.";
+    else if(method==="qr"&&(!value||value.length>2048))error="امسح رمز QR أو أدخل محتواه.";
+    if(error){notice("lookupError",error);$("registration").focus();return;}
+    try{await sendCode({service,method,value});}catch(err){notice("lookupError",err.message);return;}
+    $("queryService").textContent="الاستعلام عن "+services[service];
+    const masked=method==="registration"||method==="national"?"•••• "+value.slice(-4):method==="qr"?"رمز QR":"الاسم الكامل";
+    $("queryDetail").textContent=method==="name"?masked:methods[method].label+" · "+masked;
+    otpInputs.forEach(x=>x.value="");notice("otpError");showStage(2);startCooldown();otpInputs[0].focus();
+  });
+  async function sendCode(next){
+    const btn=stage===1?$("lookupBtn"):$("resendBtn");
+    const r=await busy(btn,()=>api("request_otp",next));
+    request=next;token=r.token;$("otpEmail").textContent=r.email||"بريدك الإلكتروني المسجل";
+  }
+  function fill(d){
+    document.querySelectorAll("[data-f]").forEach(x=>x.textContent=d[x.dataset.f]??"—");
+    const row=(cells,tag)=>{const tr=document.createElement("tr");cells.forEach(c=>{const td=document.createElement(tag);td.textContent=c;tr.append(td);});return tr;};
+    $("courses").replaceChildren(...(d.courses||[]).map(c=>row(c,"td")));
+    $("coursesTotal").replaceChildren(...(d.total?[row(d.total,"td")]:[]));
+  }
+  function distribute(start,raw){
+    const digits=normalize(raw).replace(/\D/g,"").slice(0,6-start);if(!digits)return;
+    [...digits].forEach((d,i)=>otpInputs[start+i].value=d);
+    otpInputs[Math.min(start+digits.length,5)].focus();
+  }
+  otpInputs.forEach((input,index)=>{
+    input.addEventListener("input",()=>{const digits=normalize(input.value).replace(/\D/g,"");input.value="";if(digits)distribute(digits.length===6?0:index,digits);notice("otpError");});
+    input.addEventListener("paste",e=>{e.preventDefault();const code=normalize(e.clipboardData.getData("text")).replace(/\D/g,"");distribute(code.length===6?0:index,code);notice("otpError");});
+    input.addEventListener("keydown",e=>{
+      if(e.key==="Backspace"&&!input.value&&index>0){e.preventDefault();otpInputs[index-1].value="";otpInputs[index-1].focus();}
+      if(e.key==="ArrowLeft"&&index>0){e.preventDefault();otpInputs[index-1].focus();}
+      if(e.key==="ArrowRight"&&index<5){e.preventDefault();otpInputs[index+1].focus();}
+    });
+    input.addEventListener("focus",()=>input.select());
+  });
+  $("otpForm").addEventListener("submit",async e=>{
+    e.preventDefault();if(stage!==2||!token)return;
+    const code=otpInputs.map(x=>x.value).join("");
+    if(!/^\d{6}$/.test(code)){notice("otpError","يرجى إدخال رمز التحقق كاملاً.");return;}
+    let data;
+    try{data=await busy($("verifyBtn"),()=>api("verify_otp",{token,code}));}
+    catch(err){otpInputs.forEach(x=>x.value="");notice("otpError",err.message);otpInputs[0].focus();return;}
+    if(stage!==2)return;
+    const academic=data.kind==="academic";
+    $("resultTitle").textContent=academic?"نتيجتك الأكاديمية":"بيانات الوثيقة";
+    $("academicView").hidden=!academic;$("certificateView").hidden=academic;
+    fill(data);
+    otpInputs.forEach(x=>x.value="");notice("otpError");showStage(3);$("resultTitle").focus();
+  });
+  $("resendBtn").addEventListener("click",async()=>{
+    if(stage!==2||Date.now()<readyAt||!request)return;otpInputs.forEach(x=>x.value="");notice("otpError");
+    try{await sendCode(request);}catch(err){notice("otpError",err.message);return;}
+    startCooldown();otpInputs[0].focus();
+  });
+  $("newChat").addEventListener("click",()=>reset());$("resetBtn").addEventListener("click",()=>reset());$("backBtn").addEventListener("click",()=>reset(true));
+  $("printBtn").addEventListener("click",()=>window.print());
+
+  // Native browser QR scanning, with local image input and manual fallback.
+  async function makeReader(){
+    if(typeof window.BarcodeDetector!=="function")throw new Error("قراءة QR غير متاحة في هذا المتصفح. يمكنك إدخال محتوى الرمز يدوياً.");
+    if(window.BarcodeDetector.getSupportedFormats){
+      const formats=await window.BarcodeDetector.getSupportedFormats();
+      if(!formats.includes("qr_code"))throw new Error("هذا المتصفح لا يدعم قراءة QR. استخدم الإدخال اليدوي.");
+    }
+    return new window.BarcodeDetector({formats:["qr_code"]});
+  }
+  function acceptQR(value){
+    if(stage!==1||method!=="qr"||!value||value.length>2048)return;
+    stopCamera();$("registration").value=value;notice("lookupError");notice("scanNote","تمت قراءة QR. اضغط متابعة.");$("registration").focus();
+  }
+  $("openCamera").addEventListener("click",async()=>{
+    if(stage!==1||method!=="qr")return;
+    stopCamera();const token=generation;notice("scanNote");$("openCamera").disabled=true;
+    try{
+      const reader=await makeReader();
+      if(!navigator.mediaDevices?.getUserMedia)throw new Error("الكاميرا تتطلب متصفحاً يدعمها واتصالاً آمناً. اختر صورة أو أدخل محتوى الرمز.");
+      const media=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}},audio:false});
+      if(token!==generation||stage!==1||method!=="qr"){media.getTracks().forEach(t=>t.stop());return;}
+      stream=media;$("qrVideo").srcObject=media;$("cameraArea").hidden=false;await $("qrVideo").play();
+      notice("scanNote","وجّه الكاميرا نحو رمز QR.");
+      async function scan(){
+        if(token!==generation||!stream)return;
+        try{
+          if($("qrVideo").readyState>=2){
+            const found=await reader.detect($("qrVideo"));
+            if(token!==generation)return;
+            if(found.length){acceptQR(found[0].rawValue);return;}
+          }
+        }catch(err){if(token===generation){stopCamera();notice("scanNote","تعذّرت قراءة الرمز. اختر صورة أو أدخله يدوياً.");}return;}
+        if(token===generation)setTimeout(scan,220);
+      }
+      scan();
+    }catch(err){if(token!==generation)return;stopCamera();notice("scanNote",["NotAllowedError","NotFoundError","NotReadableError"].includes(err.name)?"تعذّر الوصول إلى الكاميرا. تحقق من الإذن أو اختر صورة.":err.message||"الكاميرا غير متاحة.");}
+  });
+  $("closeCamera").addEventListener("click",()=>{stopCamera();notice("scanNote");});
+  $("uploadQR").addEventListener("click",()=>{if(stage===1&&method==="qr")$("qrFile").click();});
+  $("qrFile").addEventListener("change",async e=>{
+    const file=e.target.files?.[0];e.target.value="";if(!file||stage!==1||method!=="qr")return;
+    stopCamera();const token=generation;notice("scanNote","جارٍ قراءة الصورة…");let bitmap;
+    try{
+      if(file.size>12*1024*1024)throw new Error("اختر صورة بحجم أقل من 12 ميغابايت.");
+      const reader=await makeReader();bitmap=await createImageBitmap(file);const found=await reader.detect(bitmap);
+      if(token!==generation)return;
+      if(!found.length)throw new Error("لم نجد رمز QR. اختر صورة أوضح.");
+      acceptQR(found[0].rawValue);
+    }catch(err){if(token===generation)notice("scanNote",err.message||"تعذّرت قراءة الصورة.");}
+    finally{bitmap?.close();}
+  });
+  document.addEventListener("visibilitychange",()=>{if(document.hidden&&stream)stopCamera();});
+  window.addEventListener("pagehide",stopCamera);
+  setMethod("registration");syncService();
+})();
+</script>
+</body>
+</html>

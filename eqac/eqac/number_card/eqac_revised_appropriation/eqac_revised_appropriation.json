@@ -1,0 +1,22 @@
+{
+ "color": "#2d3142",
+ "creation": "2026-12-16 23:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "dynamic_filters_json": "{\"company\": \"frappe.defaults.get_user_default(\\\"Company\\\")\", \"fiscal_year\": \"erpnext.utils.get_fiscal_year(frappe.datetime.get_today(), false, false)\", \"as_of\": \"frappe.datetime.get_today()\"}",
+ "filters_json": "{}",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "EQAC Revised Appropriation",
+ "modified": "2026-12-17 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EQAC",
+ "name": "EQAC Revised Appropriation",
+ "owner": "Administrator",
+ "report_field": "revised",
+ "report_function": "Sum",
+ "report_name": "EQAC Chapter Position",
+ "show_full_number": 1,
+ "type": "Report"
+}

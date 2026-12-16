@@ -1,0 +1,163 @@
+{
+ "doctype": "DocType",
+ "module": "EQAC",
+ "name": "EQAC Government Contract",
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "EQAC Finance Preparer",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "EQAC Budget Reviewer",
+   "read": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "create": 1,
+   "report": 1
+  }
+ ],
+ "is_submittable": 1,
+ "track_changes": 1,
+ "autoname": "format:EQAC-CT-{#####}",
+ "fields": [
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "contract_number",
+   "label": "Contract Number",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "title",
+   "label": "Contract Subject",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "supplier",
+   "label": "Contractor",
+   "fieldtype": "Link",
+   "options": "Supplier",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "project",
+   "label": "Development Project",
+   "fieldtype": "Link",
+   "options": "Project"
+  },
+  {
+   "fieldname": "signing_date",
+   "label": "Signing Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "label": "Planned Completion Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contract_value",
+   "label": "Contract Value",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "retention_rate",
+   "label": "Retention Rate",
+   "fieldtype": "Percent",
+   "description": "Rate agreed in the contract. No legal default is applied."
+  },
+  {
+   "fieldname": "authority",
+   "label": "Issuing Authority",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "legal_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "evidence",
+   "label": "Approval Document",
+   "fieldtype": "Attach",
+   "reqd": 1
+  },
+  {
+   "fieldname": "allocations",
+   "label": "Annual Allocations",
+   "fieldtype": "Table",
+   "options": "EQAC Contract Allocation",
+   "reqd": 1,
+   "allow_on_submit": 1
+  },
+  {
+   "fieldname": "total_allocated",
+   "label": "Total Allocated",
+   "fieldtype": "Currency",
+   "precision": "3",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "submitted_key",
+   "label": "Submitted Contract",
+   "fieldtype": "Data",
+   "unique": 1,
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "field_order": [
+  "company",
+  "contract_number",
+  "title",
+  "supplier",
+  "project",
+  "signing_date",
+  "end_date",
+  "currency",
+  "contract_value",
+  "retention_rate",
+  "authority",
+  "legal_reference",
+  "evidence",
+  "allocations",
+  "total_allocated",
+  "submitted_key"
+ ]
+}

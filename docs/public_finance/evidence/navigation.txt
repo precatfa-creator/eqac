@@ -1,0 +1,7 @@
+PASS Arabic RTL workspace and dock
+PASS chapter position with unassigned training allocation
+PASS Arabic project and funding filters
+PASS explorer five chapters, 20 rows, 22500 LYD, collapse and expand
+PASS five reference labels, selective addition to unsaved draft
+PASS Arabic multi-year project report and budget form
+PASS Arabic user manual opens from workspace with all images and diagrams

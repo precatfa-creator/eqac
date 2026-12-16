@@ -1,0 +1,32 @@
+{
+ "chart_name": "EQAC Appropriation by Chapter",
+ "chart_type": "Report",
+ "creation": "2026-12-16 23:30:00.000000",
+ "currency": "LYD",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "dynamic_filters_json": "{\"company\": \"frappe.defaults.get_user_default(\\\"Company\\\")\", \"fiscal_year\": \"erpnext.utils.get_fiscal_year(frappe.datetime.get_today(), false, false)\", \"as_of\": \"frappe.datetime.get_today()\"}",
+ "empty_state_message": "No appropriations for this fiscal year yet.",
+ "filters_json": "{}",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-17 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EQAC",
+ "name": "EQAC Appropriation by Chapter",
+ "owner": "Administrator",
+ "report_name": "EQAC Chapter Position",
+ "roles": [],
+ "timeseries": 0,
+ "type": "Donut",
+ "use_report_chart": 0,
+ "x_field": "chapter",
+ "y_axis": [
+  {
+   "color": "#2d3142",
+   "doctype": "Dashboard Chart Field",
+   "y_field": "revised"
+  }
+ ]
+}
