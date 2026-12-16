@@ -1,7 +1,7 @@
 app_name = "eqac"
 app_title = "EQAC"
 app_publisher = "ARD"
-app_description = "ARD"
+app_description = "EQAC"
 app_email = "support@ard.ly"
 app_license = "mit"
 

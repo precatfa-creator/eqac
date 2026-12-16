@@ -1,6 +1,6 @@
 ### EQAC
 
-ARD
+EQAC
 
 ### Installation
 
